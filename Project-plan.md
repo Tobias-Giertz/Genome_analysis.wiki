@@ -31,6 +31,8 @@ The analysis will be performed on a trimmed subset of the data used in the paper
 |**9. Metabolic Pathway Reconstruction for chosen bins**|Annotated bins (.gff/.faa), reference pathway DB (e.g. KEGG)|Lists of pathways/reactions (.tsv, .xlsx) / diagrams|DNA bins + annotation|eggNOG-mapper (KEGG), other pathway tools (e.g., KAAS)|~1–2 h (varies)|
 
 
+![Project_plan_flowchart drawio](https://github.com/user-attachments/assets/d13d507e-fcae-4076-8569-7146de9a1b3e)
+
 
 
 #### Timeline
