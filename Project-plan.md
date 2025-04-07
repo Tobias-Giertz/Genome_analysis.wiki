@@ -62,6 +62,7 @@ genome_analyses/
 │   ├── 04_annotation/
 │   └── 05_expression/
 ├── ga_code/
+|   ├── ga_slurm_logs/
 ├── ga_data/
 │   ├── raw_data/
 |   |   ├── DNA_trimmed/
