@@ -55,14 +55,14 @@ The project data will be stored on my personal Github. Metadata will be organize
 
 ``` css
 genome_analyses/
-├── analyses/
+├── ga_analyses/
 │   ├── 01_preprocessing/
 │   ├── 02_assembly/
 │   ├── 03_binning/
 │   ├── 04_annotation/
 │   └── 05_expression/
-├── code/
-├── data/
+├── ga_code/
+├── ga_data/
 │   ├── raw_data/
 │   ├── trimmed_data/
 │   └── metadata/
