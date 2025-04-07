@@ -64,6 +64,8 @@ genome_analyses/
 ├── ga_code/
 ├── ga_data/
 │   ├── raw_data/
+|   |   ├── DNA_trimmed/
+|   |   ├── RNA_untrimmed/
 │   ├── trimmed_data/
 │   └── metadata/
 ```
