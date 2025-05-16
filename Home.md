@@ -35,10 +35,10 @@ The researchers collected metagenomic and metatranscriptomic samples to explore 
 
 The goals and design of this study directly shape the steps required in our computational pipeline:
 1. **Large Data Volume**: The study involves deep sequencing (both DNA and RNA), requiring extensive preprocessing and assembly steps on HPC infrastructure.
-2. **Dual Data Types**: The pipeline must handle both **metagenomic** and **metatranscriptomic** data, each requiring distinct quality control approaches (e.g., rRNA removal in RNA data).
-3. **Focus on MAG Recovery**: Accurate **binning** and **quality assessment** of MAGs is critical. Tools like **MetaBAT**, **CheckM**, and **GTDB-Tk** are used to extract, evaluate, and classify MAGs from the metagenomic assembly.
+2. **Dual Data Types**: The pipeline must handle both metagenomic and metatranscriptomic data, each requiring distinct quality control approaches (e.g., rRNA removal in RNA data).
+3. **Focus on MAG Recovery**: Accurate binning and quality assessment of MAGs is critical. Tools like MetaBAT, CheckM, and GTDB-Tk are used to extract, evaluate, and classify MAGs from the metagenomic assembly.
 4. **Functional Annotation Goals**: Later stages of the analysis will require annotation of metabolic functions, which means the pipeline should result in high-quality, near-complete MAGs to enable pathway-level interpretations.
-5. **Reproducibility**: The objective of the project is to reproduce this analysis reliably. Emphasis is placed on **scripted workflows**, **logging**, and **clear directory structure**, to mirror how computational biology is conducted in real research settings. Since we will be using a subset of the data used in the study, some variation is to be expected in the results.
+5. **Reproducibility**: The objective of the project is to reproduce this analysis reliably. Emphasis is placed on scripted workflows, logging, and clear directory structure, to mirror how computational biology is conducted in real research settings. Since we will be using a subset of the data used in the study, some variation is to be expected in the results.
 
 
 ---
