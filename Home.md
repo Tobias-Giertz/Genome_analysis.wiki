@@ -2,9 +2,9 @@
 
 ## Introduction
 
-This project is part of the course **1MB462: Genome Analysis** at Uppsala University. The core aim of the project is not to produce novel biological findings, but to develop and demonstrate the practical skills required to build and execute a **genome-resolved metagenomics pipeline** on a real-world dataset.
+The core aim of the project is not to produce novel biological findings, but to develop and demonstrate the practical skills required to build and execute a genome-resolved metagenomics pipeline on a real-world dataset.
 
-The analysis involves large-scale short-read DNA and RNA sequencing data that are too demanding for local computing resources. Instead, the project is conducted on **UPPMAX**, a high-performance computing (HPC) facility, to simulate a realistic bioinformatics research workflow.
+The analysis involves large-scale short-read DNA and RNA sequencing data that are too demanding for local computing resources. Instead, the project is conducted on UPPMAX, a high-performance computing (HPC) facility, to simulate a realistic bioinformatics research workflow.
 
 Throughout the project, students will:
 - Use command-line tools for processing and analyzing large sequencing datasets
@@ -12,7 +12,7 @@ Throughout the project, students will:
 - Understand the structure of bioinformatics pipelines, including quality control, assembly, binning, and taxonomic classification
 - Gain experience with real biological data from a published study
 
-The specific dataset used comes from a real metagenomic study, and the goal is to **reproduce and document** the computational analysis steps from that study, rather than to generate new interpretations. The biological context of the study and its original research questions will be introduced in the next section.
+The specific dataset used comes from a real metagenomic study, and the goal is to reproduce and document the computational analysis steps from that study, rather than to generate new interpretations. The biological context of the study and its original research questions will be introduced in the next section.
 
 
 ---
