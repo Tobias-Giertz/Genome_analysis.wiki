@@ -15,7 +15,7 @@ Throughout the project, students will:
 The specific dataset used comes from a real metagenomic study, and the goal is to reproduce and document the computational analysis steps from that study, rather than to generate new interpretations. The biological context of the study and its original research questions will be introduced in the next section.
 
 
----
+
 
 ## The Study
 
@@ -41,7 +41,7 @@ The goals and design of this study directly shape the steps required in our comp
 5. **Reproducibility**: The objective of the project is to reproduce this analysis reliably. Emphasis is placed on scripted workflows, logging, and clear directory structure, to mirror how computational biology is conducted in real research settings. Since we will be using a subset of the data used in the study, some variation is to be expected in the results.
 
 
----
+
 
 ## Pipeline
 
@@ -75,53 +75,53 @@ ga_data/
 The DNA reads was already trimmed, but the RNA reads provided was not. 
 
 
----
+
 
 ### Assembly
 
 [text]
 
 
----
+
 
 ### Binning
 
 [text]
 
 
----
+
 
 ### Assembly Quality
 
 [text]
 
 
----
+
 
 ### Bin Quality Assessment
 
 [text]
 
 
----
+
 
 ### Selecting Top Bins
 
 [text]
 
 
----
+
 
 ### Taxonomic Classification
 
 [text]
 
 
----
+
 
 ## File Structure
 
 [text]
 
 
----
+
