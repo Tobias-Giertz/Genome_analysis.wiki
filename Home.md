@@ -45,15 +45,34 @@ The goals and design of this study directly shape the steps required in our comp
 
 ## Pipeline
 
-### Data
+### Data and Preprocessing
 
-[text]
+At the start of the project, data was accessed from a shared UPPMAX project repository containing sequencing reads from the **Thrash et al. (2017)** study. These included both metagenomic and metatranscriptomic samples.
 
----
+To enable streamlined access and maintain a clean project structure, symbolic links were created to point to the original data files within a local project directory. This allowed for transparent usage of the shared data without duplicating large files.
 
-### Preprocessing
+#### Softlinked Raw Data
 
-[text]
+The directory structure for input data was organized as follows:
+
+``` bash
+ga_data/
+└── raw_data
+    ├── DNA_trimmed
+    │   ├── SRR4342129_1.paired.trimmed.fastq.gz -> /proj/uppmax2025-3-3/Genome_Analysis/3_Thrash_2017/DNA_trimmed/...
+    │   ├── SRR4342129_2.paired.trimmed.fastq.gz -> ...
+    │   ├── SRR4342133_1.paired.trimmed.fastq.gz -> ...
+    │   └── SRR4342133_2.paired.trimmed.fastq.gz -> ...
+    └── RNA_untrimmed
+        ├── SRR4342137.1.fastq.gz -> ...
+        ├── SRR4342137.2.fastq.gz -> ...
+        ├── SRR4342139.1.fastq.gz -> ...
+        └── SRR4342139.2.fastq.gz -> ...
+
+
+```
+
+The DNA reads was already trimmed, but the RNA reads provided was not. 
 
 
 ---
