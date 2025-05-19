@@ -75,11 +75,45 @@ ga_data/
 The DNA reads was already trimmed, but the RNA reads provided was not. 
 
 
+#### Trimming the Transcriptome
+
+[text]
 
 
 ### Assembly
+**Tool Used:** `MEGAHIT`
+- Version used: _(insert version here if known)_
+- Run on UPPMAX using a Slurm script with allocated cores and memory
+- Input: Two trimmed DNA read pairs
+- Output: `final.contigs.fa` containing all contigs from the assembly
 
-[text]
+#### Output Location
+The assembled contigs were saved in the following directory:
+
+``` bash
+ga_analyses/02_assembly/full_megahit_out/
+├── checkpoints.txt
+├── done
+├── final.contigs.fa
+├── final.contigs.fa.amb
+├── final.contigs.fa.ann
+├── final.contigs.fa.bwt
+├── final.contigs.fa.pac
+├── final.contigs.fa.sa
+├── intermediate_contigs
+├── log
+└── options.json
+```
+
+#### Assembly Statistics
+A quality overview of the assembled contigs was generated using `quast` (see Quality Control section), revealing:
+
+- ~110,000 contigs ≥ 1kb
+- Largest contig: ~288kb
+- N50: ~2.9kb
+- Total assembly length: ~278 Mbp
+
+
 
 
 
