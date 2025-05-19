@@ -81,7 +81,10 @@ The DNA reads was already trimmed, but the RNA reads provided was not.
 
 
 ### Assembly
+
 **Tool Used:** `MEGAHIT`
+Script: `ga_code/02_genome_assembly_megahit.sh`
+
 - Version used: _(insert version here if known)_
 - Run on UPPMAX using a Slurm script with allocated cores and memory
 - Input: Two trimmed DNA read pairs
@@ -120,8 +123,28 @@ A quality overview of the assembled contigs was generated using `quast` (see Qua
 
 ### Binning
 
-[text]
 
+**Tool Used:** `MetaBAT2`
+Script: `ga_code/03_1_binning_metabat2.sh`
+
+Once the metagenome assembly was complete, the next major step was to recover metagenome-assembled genomes (MAGs) by grouping contigs belonging to the same microbial genome.
+
+We used the tool MetaBAT2, which leverages both sequence composition (e.g., tetranucleotide frequencies) and abundance information (based on read coverage across samples) to cluster contigs into bins.
+
+**Steps**
+1. Assembly aligning: `bwa mem`
+2. Indexing: `samtools`
+3. Coverage Profiling: `jgi_summarize_bam_contig_depths`
+4. Binning: `MetaBAT2`  
+
+#### Summary
+
+Script: `ga_code/03_2_bin_summary.sh`
+
+**Bin Summary**  
+   - Number of contigs
+   - Total base pairs
+   - Length of the longest contig
 
 
 
