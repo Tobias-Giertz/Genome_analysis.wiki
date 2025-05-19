@@ -137,14 +137,13 @@ We used the tool MetaBAT2, which leverages both sequence composition (e.g., tetr
 3. Coverage Profiling: `jgi_summarize_bam_contig_depths`
 4. Binning: `MetaBAT2`  
 
+
+
 #### Summary
 
 Script: `ga_code/03_2_bin_summary.sh`
 
-**Bin Summary**  
-   - Number of contigs
-   - Total base pairs
-   - Length of the longest contig
+Number of contigs, Total base pairs and Length of the longest contig was summarized in `bin_summary.tsv`.
 
 
 
