@@ -149,7 +149,25 @@ Number of contigs, Total base pairs and Length of the longest contig was summari
 
 ### Assembly Quality
 
-[text]
+**Tool Used:** `QUAST`
+Script: `ga_code/04_1_assembly_quality_quast.sh`
+
+After generating bins, the next step was to assess the quality of the candidate genomes. High-quality bins should ideally be both complete and uncontaminated. While not specific to bins, QUAST provided an overview of the assembly quality by reporting.
+
+- Number of contigs above various length thresholds
+- Total assembly size
+- GC content
+- N50 and L50 statistics
+
+
+#### Filtering High-Quality MAGs
+
+Based on CheckM output, bins were filtered to retain only those with:
+
+- **≥ 70% completeness**
+- **≤ 10% contamination**
+
+This yielded a subset of 23 quality MAGs for further taxonomic classification and functional annotation.
 
 
 
