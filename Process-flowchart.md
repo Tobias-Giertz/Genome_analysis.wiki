@@ -14,9 +14,6 @@ Step | Tool | Script | Important parameter setting | Input file(s) | Input path(
 
 # Support script
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 Step | Tool | Script | Important parameter setting | Input file(s) | Input path(s) | Output file(s) | Output path(s)
 -- | -- | -- | -- | -- | -- | -- | --
 A | FastQC | 01_3_fastqc_compare_trimmed_vs_untrimmed.sh | -t 2 | SRR4342137.1.fastq.gz, SRR4342137_R1_paired.fastq.gz | raw_data/RNA_untrimmed, trimmed_data | fastqc_summary_comparison.tsv | 01_preprocessing/fastqc_compare
@@ -27,7 +24,3 @@ E | bash loop | 06_2_summarize_prokka.sh | grep fields in annotation.txt | *_ann
 F | Python | eggnog_summaries.py | counts COG/KEGG/GO | *.annotations | 07_eggnog | cog_counts.tsv, kegg_counts.tsv, go_counts.tsv | 07_eggnog/summaries
 G | R | 06_5_plot_functional_heatmaps_top20.R | seaborn heatmaps | *_counts.tsv | 07_eggnog/summaries | *.png | same
 H | bash utility | count_reads.sh | zcat + wc | *.fastq.gz | various | Number of reads (printed to stdout) | —
-
-</body></html><!--EndFragment-->
-</body>
-</html>
