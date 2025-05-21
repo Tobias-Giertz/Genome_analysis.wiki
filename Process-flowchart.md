@@ -25,50 +25,31 @@ F | Python | eggnog_summaries.py | counts COG/KEGG/GO | *.annotations | 07_eggno
 G | R | 06_5_plot_functional_heatmaps_top20.R | seaborn heatmaps | *_counts.tsv | 07_eggnog/summaries | *.png | same
 H | bash utility | count_reads.sh | zcat + wc | *.fastq.gz | various | Number of reads (printed to stdout) | —
 
+
+# Process flowchart
 ``` mermaid
 flowchart TD
+  A1[Trimmomatic\n01_RNA_preprocessing_trimmomatic.sh] --> A2[FastQC\n01_2_fastqc_trimmed_RNA.sh]
+  A2 --> A3[FastQC Compare\n01_3_fastqc_compare_trimmed_vs_untrimmed.sh]
 
-%% Define nodes for each step
-A1[01_RNA_preprocessing_trimmomatic.sh<br>Trimmomatic] --> A2[01_2_fastqc_trimmed_RNA.sh<br>FastQC trimmed]
-A1 -->|Trimmed FASTQ| D1[ga_data/trimmed_data]
-B1[01_3_fastqc_compare_trimmed_vs_untrimmed.sh<br>FastQC compare] --> D2[fastqc_summary_comparison.tsv]
+  B1[MEGAHIT\n02_genome_assembly_megahit.sh] --> C1[MetaBAT2\n03_1_binning_metabat2.sh]
+  C1 --> D1[CheckM\n04_2_bin_quality_checkm.sh]
+  D1 --> D2[Select Top Bins\n05_1_select_top_bins.sh]
+  D2 --> E1[GTDB-Tk\n05_2_taxonomy_gtdbtk.sh]
 
-C1[02_genome_assembly_megahit.sh<br>MEGAHIT] -->|final.contigs.fa| D3[ga_analyses/02_assembly/full_megahit_out]
-D3 --> E1[03_1_binning_metabat2.sh<br>MetaBAT2]
+  D2 --> F1[Prokka\n06_1_loop__prokka.sh]
+  F1 --> F2[Prokka Summary\n06_2_summarize_prokka.sh]
+  F1 --> G1[eggNOG-mapper\n06_3_functional_eggnog.sh]
+  G1 --> G2[eggNOG Summary\n06_4_eggnog_summary.sh]
+  G2 --> G3[Plot Heatmaps\n06_5_plot_functional_heatmaps_top20.R]
+  G1 --> G4[KEGG Mapper Format\n09_3_extract_ko_identifiers.sh]
 
-E1 --> F1[04_2_bin_quality_checkm.sh<br>CheckM]
-F1 --> G1[05_1_select_top_bins.sh<br>awk script]
+  A1 --> H1[Expression Analysis\n09_1_expression_activity.sh]
+  F1 --> H1
+  B1 --> H1
+  H1 --> H2[Count all bins\n09_2_count_all_bins_featureCounts.sh]
 
-G1 --> H1[05_2_taxonomy_gtdbtk.sh<br>GTDB-Tk]
-G1 --> I1[06_1_loop__prokka.sh<br>Prokka]
-I1 --> J1[06_2_summarize_prokka.sh<br>Summary script]
-
-J1 --> K1[06_3_functional_eggnog.sh<br>eggNOG-mapper]
-K1 --> L1[06_4_eggnog_summary.sh<br>Python script]
-L1 --> M1[06_5_plot_functional_heatmaps_top20.R<br>R heatmaps]
-
-G1 -->|top bins FASTA| N1[Expression: 09_1_expression_activity.sh<br>Bowtie2 + featureCounts]
-N1 -->|GTF from Prokka| O1[09_2_count_all_bins_featureCounts.sh]
-
-%% Optional / extra analysis nodes
-subgraph Extras
-    B1
-    P1[03_2_bin_summary.sh<br>bash summary]
-    Q1[04_2_bin_quality_checkm_old.sh]
-    R1[06_5_plot_functional_heatmaps_top20.R]
-    S1[09_3_extract_ko_identifiers.sh]
-    T1[eggnog_summaries.py]
-    U1[count_reads.sh]
-end
-
-%% Edges for data dependencies
-A1 --> B1
-D3 --> E1
-E1 --> F1
-F1 --> G1
-G1 --> I1
-I1 --> K1
-K1 --> S1
-S1 --> R1
+  C1 --> I1[Bin Summary\n03_2_bin_summary.sh]
+  A1 --> J1[Read Count Utility\ncount_reads.sh]
 
 ```
