@@ -146,36 +146,42 @@ Script: `ga_code/03_2_bin_summary.sh`
 Number of contigs, Total base pairs and Length of the longest contig was summarized in `bin_summary.tsv`.
 
 
+### Bin Quality Assessment
 
-### Assembly Quality
+After generating bins, the next step was to assess the quality of the candidate genomes. High-quality bins should ideally be both complete and uncontaminated.
 
+#### QUAST – Assembly Metrics
 **Tool Used:** `QUAST`
 Script: `ga_code/04_1_assembly_quality_quast.sh`
 
-After generating bins, the next step was to assess the quality of the candidate genomes. High-quality bins should ideally be both complete and uncontaminated. While not specific to bins, QUAST provided an overview of the assembly quality by reporting.
-
+While not specific to bins, QUAST provided an overview of the assembly quality by reporting:
 - Number of contigs above various length thresholds
 - Total assembly size
 - GC content
 - N50 and L50 statistics
 
+#### CheckM – MAG Completeness and Contamination
+**Tool Used:** `ChackM`
+Script: `ga_code/04_2_bin_quality_checkm.sh`
+
+CheckM was the primary tool for evaluating bin quality. It uses lineage-specific single-copy marker genes to estimate:
+
+- **Completeness** – how many expected genes are present
+- **Contamination** – how many markers occur in multiple copies (indicating redundancy)
+- **Strain heterogeneity** – variability in gene copies that may suggest bin chimerism
+
+The pipeline included:
+
+- Renaming bins to avoid issues with CheckM's dot-notation restrictions
+- Running `checkm lineage_wf` with the `--reduced_tree` option
+- Summarizing results with `checkm qa` into a final `.tsv` report
 
 #### Filtering High-Quality MAGs
-
 Based on CheckM output, bins were filtered to retain only those with:
-
 - **≥ 70% completeness**
 - **≤ 10% contamination**
 
 This yielded a subset of 23 quality MAGs for further taxonomic classification and functional annotation.
-
-
-
-
-### Bin Quality Assessment
-
-[text]
-
 
 
 
