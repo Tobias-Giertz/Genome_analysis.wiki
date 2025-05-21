@@ -1,4 +1,4 @@
-Primary pipeline
+# Primary pipeline
 
 Step | Tool | Script | Important parameter setting | Input file(s) | Input path(s) | Output file(s) | Output path(s)
 -- | -- | -- | -- | -- | -- | -- | --
@@ -12,3 +12,22 @@ Step | Tool | Script | Important parameter setting | Input file(s) | Input path(
 8 | eggNOG-mapper | 06_3_functional_eggnog.sh | --itype proteins, --cpu 4 | *.faa from Prokka | 06_annotations | *_emapper.annotations | 07_eggnog
 9 | bowtie2 + featureCounts | 09_1_expression_activity.sh | -p 2, -B, -C, featureCounts -T 2 -p | SRR4342137_R1/2_paired.fastq.gz, final.contigs.fa, annotations.gtf | trimmed_data, reference, alignment | gene_counts.txt | 03_counts
 
+# Support script
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Step | Tool | Script | Important parameter setting | Input file(s) | Input path(s) | Output file(s) | Output path(s)
+-- | -- | -- | -- | -- | -- | -- | --
+A | FastQC | 01_3_fastqc_compare_trimmed_vs_untrimmed.sh | -t 2 | SRR4342137.1.fastq.gz, SRR4342137_R1_paired.fastq.gz | raw_data/RNA_untrimmed, trimmed_data | fastqc_summary_comparison.tsv | 01_preprocessing/fastqc_compare
+B | summary script | 03_2_bin_summary.sh | grep, awk | bin.*.fa | 03_binning | bin_summary.tsv | same
+C | CheckM | 04_2_bin_quality_checkm_old.sh | old version of CheckM | bin.*.fa | 03_binning | qa_results.tsv | 04_2_checkm
+D | awk script | 05_1_select_top_bins.sh | awk filters completeness ≥70, contamination ≤10 | checkm_bin_summary.tsv | 04_quality_control | top_bins.tsv | 05_selected_bins
+E | bash loop | 06_2_summarize_prokka.sh | grep fields in annotation.txt | *_annotation.txt | 06_annotations | prokka_summary.tsv | same
+F | Python | eggnog_summaries.py | counts COG/KEGG/GO | *.annotations | 07_eggnog | cog_counts.tsv, kegg_counts.tsv, go_counts.tsv | 07_eggnog/summaries
+G | R | 06_5_plot_functional_heatmaps_top20.R | seaborn heatmaps | *_counts.tsv | 07_eggnog/summaries | *.png | same
+H | bash utility | count_reads.sh | zcat + wc | *.fastq.gz | various | Number of reads (printed to stdout) | —
+
+</body></html><!--EndFragment-->
+</body>
+</html>
