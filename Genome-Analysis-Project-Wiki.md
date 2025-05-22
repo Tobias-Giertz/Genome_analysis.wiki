@@ -1,7 +1,4 @@
-
-# Genome Analysis Project Wiki
-
-## Introduction
+# Introduction
 
 The core aim of the project is not to produce novel biological findings, but to develop and demonstrate the practical skills required to build and execute a genome-resolved metagenomics pipeline on a real-world dataset.
 
@@ -15,9 +12,9 @@ Throughout the project, students will:
 
 The specific dataset used comes from a real metagenomic study, and the goal is to reproduce and document the computational analysis steps from that study, rather than to generate new interpretations. The biological context of the study and its original research questions will be introduced in the next section.
 
-## The Study
+# The Study
 
-#### *Metabolic Roles of Bacterioplankton in the Gulf of Mexico Dead Zone*
+### *Metabolic Roles of Bacterioplankton in the Gulf of Mexico Dead Zone*
 The dataset used in this project originates from a published study titled *“Metabolic Roles of Bacterioplankton in the Gulf of Mexico Dead Zone”*. The study investigates the microbial community structure and functional potential within the hypoxic (low oxygen) zone of the Gulf of Mexico - commonly referred to as a *“dead zone”* due to the drastic depletion of oxygen which limits most higher life forms.
 
 The researchers collected metagenomic and metatranscriptomic samples to explore how microbial life adapts and contributes to biogeochemical cycling in such extreme environments. Using genome-resolved metagenomics, they assembled and analyzed metagenome-assembled genomes (MAGs) to link taxonomic identity with metabolic functions.
@@ -41,9 +38,8 @@ The goals and design of this study directly shape the steps required in our comp
 
 Here is an expanded version of your **Implementation** section with deeper technical detail and contextual reasoning for each step, aligned with best practices in genome-resolved metagenomics:
 
----
 
-## Implementation
+# Implementation
 
 ``` mermaid
 flowchart TD
@@ -219,45 +215,10 @@ Pathway inference was performed using KEGG annotations from eggNOG-mapper output
 
 
 
-## Results
+# Results
 
-### Assembly Statistics
+Tables of the results of each analysis can be found under the "Summary of Results" page.
 
-| Metric                   | Value       |
-| ------------------------ | ----------- |
-| Total number of bins     | 81          |
-| High-quality bins        | 23          |
-| Total contigs            | 109,891     |
-| N50 (bp)                 | 2,937       |
-| Total assembly size (bp) | 278,082,662 |
-| Minimum contig length    | 1,000       |
-| Maximum contig length    | 287,869     |
 
-### Quality bins
 
-|        | Marker lineage                   | # genomes | # markers | # marker sets | Completeness | Contamination | Strain heterogeneity | Genome size (bp) | # ambiguous bases |
-| ------ | -------------------------------- | --------- | --------- | ------------- | ------------ | ------------- | -------------------- | ---------------- | ----------------- |
-| bin_62 | k__Bacteria (UID2495)            | 2993      | 147       | 91            | 98.9         | 0             | 0                    | 1813617          | 0                 |
-| bin_26 | c__Gammaproteobacteria (UID4274) | 112       | 577       | 287           | 98.42        | 4.17          | 0                    | 2556926          | 0                 |
-| bin_50 | k__Bacteria (UID2565)            | 2921      | 142       | 87            | 97.63        | 0             | 0                    | 3696180          | 0                 |
-| bin_6  | k__Bacteria (UID2565)            | 2921      | 143       | 87            | 95.33        | 1.88          | 0                    | 5367871          | 0                 |
-| bin_27 | k__Bacteria (UID2495)            | 2993      | 147       | 91            | 94.41        | 0             | 0                    | 2633482          | 0                 |
-| bin_57 | k__Bacteria (UID1453)            | 901       | 171       | 117           | 94.02        | 3.85          | 40                   | 2382425          | 0                 |
-| bin_39 | k__Bacteria (UID203)             | 5449      | 104       | 58            | 93.1         | 3.92          | 100                  | 2653515          | 0                 |
-| bin_49 | p__Proteobacteria (UID3880)      | 1495      | 261       | 164           | 91.87        | 9.91          | 10.53                | 2509362          | 0                 |
-| bin_20 | k__Bacteria (UID3187)            | 2258      | 188       | 117           | 91.1         | 3.42          | 0                    | 2363084          | 0                 |
-| bin_80 | k__Bacteria (UID1453)            | 901       | 171       | 117           | 91.03        | 3.94          | 42.86                | 1732076          | 0                 |
-| bin_15 | k__Bacteria (UID3187)            | 2258      | 188       | 117           | 89.69        | 5.98          | 20                   | 2342281          | 0                 |
-| bin_47 | k__Bacteria (UID203)             | 5449      | 104       | 58            | 89.66        | 9.48          | 10.53                | 2910946          | 0                 |
-| bin_16 | k__Bacteria (UID2495)            | 2993      | 147       | 91            | 86.81        | 0             | 0                    | 1560085          | 0                 |
-| bin_32 | c__Gammaproteobacteria (UID4267) | 119       | 544       | 284           | 85.24        | 2.23          | 10                   | 2956285          | 0                 |
-| bin_65 | k__Bacteria (UID2565)            | 2921      | 146       | 90            | 83.83        | 1.11          | 0                    | 6222696          | 0                 |
-| bin_3  | p__Cyanobacteria (UID2143)       | 129       | 472       | 368           | 82.02        | 1.49          | 83.33                | 1732883          | 0                 |
-| bin_36 | k__Bacteria (UID2565)            | 2921      | 142       | 87            | 81.89        | 0.57          | 0                    | 2453768          | 0                 |
-| bin_41 | p__Bacteroidetes (UID2605)       | 350       | 316       | 210           | 80.78        | 0.49          | 50                   | 2531739          | 0                 |
-| bin_42 | k__Bacteria (UID1453)            | 901       | 171       | 117           | 80.14        | 2.99          | 0                    | 2872303          | 0                 |
-| bin_33 | k__Bacteria (UID1452)            | 924       | 151       | 101           | 78.7         | 1.98          | 50                   | 1829765          | 0                 |
-| bin_37 | p__Actinobacteria (UID1454)      | 732       | 199       | 116           | 78.2         | 4.68          | 100                  | 1441570          | 0                 |
-| bin_4  | p__Euryarchaeota (UID3)          | 148       | 188       | 125           | 76.03        | 0.8           | 0                    | 1803206          | 0                 |
-| bin_46 | o__Actinomycetales (UID1663)     | 488       | 310       | 185           | 70.42        | 0.27          | 100                  | 1692322          | 0                 |
-
+# In comparison to the Study
