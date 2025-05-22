@@ -69,7 +69,52 @@
 
 ### eggNOG
 
+Top 15 KEGG Orthology (KO) terms detected across all 23 bins.
 
+| KO ID     | Description                                     | Total Bins |
+| --------- | ----------------------------------------------- | ---------- |
+| ko:K00059 | malate dehydrogenase (EC 1.1.1.37)              | 23         |
+| ko:K17759 | translation elongation factor P (EF-P)          | 23         |
+| ko:K02003 | ABC transporter, permease protein               | 23         |
+| ko:K03593 | 50S ribosomal protein L25                       | 23         |
+| ko:K00939 | DNA-directed RNA polymerase beta subunit (rpoB) | 23         |
+| ko:K02528 | Unknown function                                | 23         |
+| ko:K01992 | Unknown function                                | 23         |
+| ko:K01990 | glutamate synthase [NADPH] large chain          | 23         |
+| ko:K00655 | Unknown function                                | 23         |
+| ko:K10773 | Unknown function                                | 23         |
+| ko:K01883 | Unknown function                                | 23         |
+| ko:K01889 | Unknown function                                | 23         |
+| ko:K03177 | Unknown function                                | 23         |
+| ko:K00605 | Unknown function                                | 22         |
+| ko:K02428 | Unknown function                                | 22         |
+
+### Quast
+
+``` bash
+Assembly	final.contigs
+# contigs (>= 0 bp)	109891
+# contigs (>= 1000 bp)	109891
+# contigs (>= 5000 bp)	8467
+# contigs (>= 10000 bp)	2769
+# contigs (>= 25000 bp)	598
+# contigs (>= 50000 bp)	152
+Total length (>= 0 bp)	278082662
+Total length (>= 1000 bp)	278082662
+Total length (>= 5000 bp)	97833895
+Total length (>= 10000 bp)	59124909
+Total length (>= 25000 bp)	27606765
+Total length (>= 50000 bp)	12690894
+# contigs	109891
+Largest contig	287869
+Total length	278082662
+GC (%)	49.31
+N50	2937
+N75	1562
+L50	19480
+L75	53154
+# N's per 100 kbp	0.00
+```
 
 
 ### GTDB-Tk
