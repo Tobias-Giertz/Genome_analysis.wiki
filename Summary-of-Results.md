@@ -68,3 +68,33 @@
 | bin_80 | 144     | 1732076 | 1688 | 27   |
 
 ### eggNOG
+
+
+
+
+### GTDB-Tk
+| Bin ID   | Taxonomy (Short)                          | Method                                 | MSA %  | RED     | Warnings                                      |
+|----------|-------------------------------------------|----------------------------------------|--------|---------|-----------------------------------------------|
+| bin_15   | Nitrospinota / LS-NOB                     | Topology + ANI                         | 77.58  | –       | –                                             |
+| bin_16   | Marinisomatota / TCS55                    | Topology + ANI                         | 82.36  | –       | –                                             |
+| bin_20   | Nitrospinota / UBA8687                    | Topology + ANI                         | 84.55  | –       | –                                             |
+| bin_26   | Gammaproteobacteria / Sedimenticolaceae   | RED-based (novel)                      | 78.65  | 0.90239 | –                                             |
+| bin_27   | Marinisomatota / JABMPR01                 | Topology only                          | 90.01  | 0.9121  | –                                             |
+| bin_32   | Gammaproteobacteria / SZUA-117            | Topology + ANI                         | 95.35  | 0.9758  | Falls outside ANI radius                      |
+| bin_33   | Chloroflexota / UBA1328                   | Topology + ANI                         | 61.95  | –       | –                                             |
+| bin_36   | Planctomycetota / UBA1268                 | Topology + ANI                         | 67.81  | –       | –                                             |
+| bin_37   | Thermoleophilia / SYFI01                  | Topology + ANI                         | 72.65  | 0.98699 | Outside ANI radius                            |
+| bin_39   | Acidimicrobiia / Ilumatobacter_A          | Topology only                          | 86.81  | 0.92058 | –                                             |
+| bin_41   | Bacteroidia / UBA9320                     | RED-based (novel)                      | 74.96  | 0.83527 | –                                             |
+| bin_42   | Acidimicrobiia / Ilumatobacter_A          | Topology only                          | 73.57  | 0.91941 | –                                             |
+| bin_46   | Actinomycetes / GCA-2699445               | Topology + ANI                         | 74.20  | 0.98401 | Falls outside ANI radius                      |
+| bin_47   | Nitrospinota / Nitrohelix                 | Topology only                          | 77.56  | 0.93627 | >10.8% markers have multiple hits             |
+| bin_49   | Gammaproteobacteria / UBA868              | Topology + ANI                         | 80.00  | –       | –                                             |
+| bin_50   | Planctomycetota / QWPN01                  | Topology + ANI                         | 87.27  | –       | –                                             |
+| bin_57   | Acidimicrobiia / UBA6944                  | Topology + ANI                         | 92.25  | –       | –                                             |
+| bin_6    | Planctomycetota / Pirellulaceae (unclass) | Topology only                          | 79.21  | 0.78654 | –                                             |
+| bin_62   | Marinisomatota / UBA2126                  | Topology only                          | 90.69  | 0.94204 | –                                             |
+| bin_65   | Planctomycetota / Fuerstiella             | Topology + ANI                         | 78.17  | –       | –                                             |
+| bin_80   | Acidimicrobiia / UBA8592                  | Topology + ANI                         | 84.49  | –       | –                                             |
+| bin_3    | Cyanobacteriia / RCC307                   | Topology + ANI                         | 76.07  | –       | –                                             |
+| bin_4    | Archaea / Poseidoniales                   | RED-based (novel, archaeal)            | 54.30  | 0.84989 | –                                             |
