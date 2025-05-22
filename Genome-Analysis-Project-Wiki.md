@@ -158,7 +158,7 @@ MAGs with ≥70% completeness and ≤10% contamination were selected for downstr
 
 The table shows the top 5 bins sorted by completeness.
 
-| Bin Id | Marker lineage                   | # genomes | # markers | # marker sets | Completeness | Contamination | Strain heterogeneity | Genome size (bp) |
+| Bin Id | Marker lineage                   | genomes | markers | marker sets | Completeness | Contamination | Strain heterogeneity | Genome size (bp) |
 | ------ | -------------------------------- | --------- | --------- | ------------- | ------------ | ------------- | -------------------- | ---------------- |
 | bin_62 | k__Bacteria (UID2495)            | 2993      | 147       | 91            | 98.9         | 0             | 0                    | 1813617          |
 | bin_26 | c__Gammaproteobacteria (UID4274) | 112       | 577       | 287           | 98.42        | 4.17          | 0                    | 2556926          |
