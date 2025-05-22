@@ -40,7 +40,6 @@ The goals and design of this study directly shape the steps required in our comp
 
 Here is an expanded version of your **Implementation** section with deeper technical detail and contextual reasoning for each step, aligned with best practices in genome-resolved metagenomics:
 
----
 
 ## Implementation
 
