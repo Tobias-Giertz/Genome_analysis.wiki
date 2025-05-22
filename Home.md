@@ -155,10 +155,12 @@ MAG quality was evaluated with CheckM (v1.1.3) using the `lineage_wf` pipeline w
 - Contamination (redundant marker genes)
 - Strain heterogeneity
 
-MAGs with ≥70% completeness and ≤10% contamination were selected for downstream taxonomic and functional analyses.
+MAGs with ≥70% completeness and ≤10% contamination were selected for downstream taxonomic and functional analyses. This resulted in in 23 bins.
 
 
 #### Table of High-Quality MAGs
+
+The table shows the top 5 bins sorted by completeness.
 
 | Bin Id | Marker lineage                   | # genomes | # markers | # marker sets | Completeness | Contamination | Strain heterogeneity | Genome size (bp) |
 | ------ | -------------------------------- | --------- | --------- | ------------- | ------------ | ------------- | -------------------- | ---------------- |
@@ -167,24 +169,7 @@ MAGs with ≥70% completeness and ≤10% contamination were selected for downstr
 | bin_50 | k__Bacteria (UID2565)            | 2921      | 142       | 87            | 97.63        | 0             | 0                    | 3696180          |
 | bin_6  | k__Bacteria (UID2565)            | 2921      | 143       | 87            | 95.33        | 1.88          | 0                    | 5367871          |
 | bin_27 | k__Bacteria (UID2495)            | 2993      | 147       | 91            | 94.41        | 0             | 0                    | 2633482          |
-| bin_57 | k__Bacteria (UID1453)            | 901       | 171       | 117           | 94.02        | 3.85          | 40                   | 2382425          |
-| bin_39 | k__Bacteria (UID203)             | 5449      | 104       | 58            | 93.1         | 3.92          | 100                  | 2653515          |
-| bin_49 | p__Proteobacteria (UID3880)      | 1495      | 261       | 164           | 91.87        | 9.91          | 10.53                | 2509362          |
-| bin_20 | k__Bacteria (UID3187)            | 2258      | 188       | 117           | 91.1         | 3.42          | 0                    | 2363084          |
-| bin_80 | k__Bacteria (UID1453)            | 901       | 171       | 117           | 91.03        | 3.94          | 42.86                | 1732076          |
-| bin_15 | k__Bacteria (UID3187)            | 2258      | 188       | 117           | 89.69        | 5.98          | 20                   | 2342281          |
-| bin_47 | k__Bacteria (UID203)             | 5449      | 104       | 58            | 89.66        | 9.48          | 10.53                | 2910946          |
-| bin_16 | k__Bacteria (UID2495)            | 2993      | 147       | 91            | 86.81        | 0             | 0                    | 1560085          |
-| bin_32 | c__Gammaproteobacteria (UID4267) | 119       | 544       | 284           | 85.24        | 2.23          | 10                   | 2956285          |
-| bin_65 | k__Bacteria (UID2565)            | 2921      | 146       | 90            | 83.83        | 1.11          | 0                    | 6222696          |
-| bin_3  | p__Cyanobacteria (UID2143)       | 129       | 472       | 368           | 82.02        | 1.49          | 83.33                | 1732883          |
-| bin_36 | k__Bacteria (UID2565)            | 2921      | 142       | 87            | 81.89        | 0.57          | 0                    | 2453768          |
-| bin_41 | p__Bacteroidetes (UID2605)       | 350       | 316       | 210           | 80.78        | 0.49          | 50                   | 2531739          |
-| bin_42 | k__Bacteria (UID1453)            | 901       | 171       | 117           | 80.14        | 2.99          | 0                    | 2872303          |
-| bin_33 | k__Bacteria (UID1452)            | 924       | 151       | 101           | 78.7         | 1.98          | 50                   | 1829765          |
-| bin_37 | p__Actinobacteria (UID1454)      | 732       | 199       | 116           | 78.2         | 4.68          | 100                  | 1441570          |
-| bin_4  | p__Euryarchaeota (UID3)          | 148       | 188       | 125           | 76.03        | 0.8           | 0                    | 1803206          |
-| bin_46 | o__Actinomycetales (UID1663)     | 488       | 310       | 185           | 70.42        | 0.27          | 100                  | 1692322          |
+
 
 
 ### Phylogenetic Classification
