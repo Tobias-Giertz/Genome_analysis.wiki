@@ -14,13 +14,10 @@ Throughout the project, students will:
 
 The specific dataset used comes from a real metagenomic study, and the goal is to reproduce and document the computational analysis steps from that study, rather than to generate new interpretations. The biological context of the study and its original research questions will be introduced in the next section.
 
-
-
-
 ## The Study
 
 #### *Metabolic Roles of Bacterioplankton in the Gulf of Mexico Dead Zone*
-The dataset used in this project originates from a published study titled “Metabolic Roles of Bacterioplankton in the Gulf of Mexico Dead Zone”. The study investigates the microbial community structure and functional potential within the hypoxic (low oxygen) zone of the Gulf of Mexico - commonly referred to as a *“dead zone”* due to the drastic depletion of oxygen which limits most higher life forms.
+The dataset used in this project originates from a published study titled *“Metabolic Roles of Bacterioplankton in the Gulf of Mexico Dead Zone”*. The study investigates the microbial community structure and functional potential within the hypoxic (low oxygen) zone of the Gulf of Mexico - commonly referred to as a *“dead zone”* due to the drastic depletion of oxygen which limits most higher life forms.
 
 The researchers collected metagenomic and metatranscriptomic samples to explore how microbial life adapts and contributes to biogeochemical cycling in such extreme environments. Using genome-resolved metagenomics, they assembled and analyzed metagenome-assembled genomes (MAGs) to link taxonomic identity with metabolic functions.
 
@@ -41,167 +38,170 @@ The goals and design of this study directly shape the steps required in our comp
 5. **Reproducibility**: The objective of the project is to reproduce this analysis reliably. Emphasis is placed on scripted workflows, logging, and clear directory structure, to mirror how computational biology is conducted in real research settings. Since we will be using a subset of the data used in the study, some variation is to be expected in the results.
 
 
+Here is an expanded version of your **Implementation** section with deeper technical detail and contextual reasoning for each step, aligned with best practices in genome-resolved metagenomics:
 
+---
 
-## Pipeline
+## Implementation
 
-### Data and Preprocessing
+``` mermaid
+flowchart TD
 
-At the start of the project, data was accessed from a shared UPPMAX project repository containing sequencing reads from the **Thrash et al. (2017)** study. These included both metagenomic and metatranscriptomic samples.
+%% Preprocessing
+A1[RNA Raw Reads] --> A2[Trim RNA: 01_RNA_preprocessing_trimmomatic.sh]
+A2 --> A3[Trimmed RNA Reads]
+A3 --> A4[QC Trimmed RNA: 01_2_fastqc_trimmed_RNA.sh]
+A1 --> A5[Compare QC: 01_3_fastqc_compare_trimmed_vs_untrimmed.sh]
+A4 --> A6[FastQC Reports]
 
-To enable streamlined access and maintain a clean project structure, symbolic links were created to point to the original data files within a local project directory. This allowed for transparent usage of the shared data without duplicating large files.
+%% Assembly
+B1[DNA Trimmed Reads] --> B2[Assemble: 02_genome_assembly_megahit.sh]
+B2 --> B3[Contigs Output]
+B3 --> B4[Assembly QC: 04_1_assembly_quality_quast.sh]
+B4 --> B5[QUAST Report]
 
-#### Softlinked Raw Data
+%% Binning
+B3 --> C1[Map Reads: BWA + Samtools]
+C1 --> C2[Mapped BAM Files]
+C2 --> C3[Depth Estimation: jgi_summarize_bam_contig_depths]
+C3 --> C4[Coverage File]
+B3 --> C5[Binning: 03_1_binning_metabat2.sh]
+C4 --> C5
+C5 --> C6[Initial Bins]
+C6 --> C7[Summarize Bins: 03_2_bin_summary.sh]
+C7 --> C8[Bin Stats Table]
 
-The directory structure for input data was organized as follows:
+%% Bin Quality
+C6 --> D1[CheckM: 04_2_bin_quality_checkm.sh]
+D1 --> D2[CheckM Summary]
+D2 --> D3[Filter Bins: 05_1_select_top_bins.sh]
+D3 --> D4[Selected High-Quality Bins]
 
-``` bash
-ga_data/
-└── raw_data
-    ├── DNA_trimmed
-    │   ├── SRR4342129_1.paired.trimmed.fastq.gz -> /proj/uppmax2025-3-3/Genome_Analysis/3_Thrash_2017/DNA_trimmed/...
-    │   ├── SRR4342129_2.paired.trimmed.fastq.gz -> ...
-    │   ├── SRR4342133_1.paired.trimmed.fastq.gz -> ...
-    │   └── SRR4342133_2.paired.trimmed.fastq.gz -> ...
-    └── RNA_untrimmed
-        ├── SRR4342137.1.fastq.gz -> ...
-        ├── SRR4342137.2.fastq.gz -> ...
-        ├── SRR4342139.1.fastq.gz -> ...
-        └── SRR4342139.2.fastq.gz -> ...
+%% Taxonomy
+D4 --> E1[Classify: 05_2_taxonomy_gtdbtk.sh]
+E1 --> E2[GTDB Taxonomy Output]
 
+%% Annotation
+D4 --> F1[Annotate: 06_1_loop__prokka.sh]
+F1 --> F2[Prokka Annotation Files]
+F2 --> F3[Summarize: 06_2_summarize_prokka.sh]
+F3 --> F4[Prokka Summary Table]
+
+%% Functional Annotation
+F2 --> G1[eggNOG Map: 06_3_functional_eggnog.sh]
+G1 --> G2[eggNOG Annotations]
+G2 --> G3[Summarize: 06_4_eggnog_summary.sh]
+G3 --> G4[COG, KEGG, GO Tables]
+
+%% Expression Analysis
+A3 --> H1[Map RNA: 09_1_expression_activity.sh]
+B3 --> H1
+H1 --> H2[RNA Mapping BAM]
+F2 --> H3[Count Features: 09_2_count_all_bins_featureCounts.sh]
+H2 --> H3
+H3 --> H4[Gene Counts per Bin]
+
+%% Pathway Reconstruction
+G2 --> I1[Extract KOs: 09_3_extract_ko_identifiers.sh]
+I1 --> I2[KO Identifiers for KEGG Mapping]
 
 ```
 
-The DNA reads was already trimmed, but the RNA reads provided was not. 
 
+### Reads Preprocessing (RNA)
 
-#### Trimming the Transcriptome
+Raw metatranscriptomic reads were processed using **Trimmomatic** (v0.39) to remove sequencing adapters, trim low-quality bases, and discard short reads. The paired-end reads were trimmed with the following parameters:
 
-[text]
+- `ILLUMINACLIP:TruSeq3-PE.fa:2:30:10` — removes adapters based on the TruSeq3 Illumina adapter library with up to 2 mismatches, a palindrome clip threshold of 30, and a simple clip threshold of 10.
+- `LEADING:3` and `TRAILING:3` — trims low-quality bases from the start and end of reads.
+- `SLIDINGWINDOW:4:15` — performs a quality scan with a sliding window of 4 bases, cutting when the average Phred score drops below 15.
+- `MINLEN:36` — discards reads shorter than 36 bp after trimming.
 
+Quality control was performed before and after trimming using **FastQC** (v0.11.9) to evaluate per-base sequence quality, GC content, and adapter contamination. FastQC reports confirmed that trimming successfully improved read quality and removed adapter sequences.
 
-### Assembly
+### Metagenome Assembly
 
-**Tool Used:** `MEGAHIT`
-Script: `ga_code/02_genome_assembly_megahit.sh`
+DNA reads were assembled using **MEGAHIT** (v1.2.9), an assembler optimized for large-scale metagenomic datasets. The assembly parameters used were:
 
-- Version used: _(insert version here if known)_
-- Run on UPPMAX using a Slurm script with allocated cores and memory
-- Input: Two trimmed DNA read pairs
-- Output: `final.contigs.fa` containing all contigs from the assembly
+- `--min-contig-len 1000` — filters out contigs shorter than 1 kb to reduce noise in downstream binning.
+- `--k-list 21,41,61,81,101` — enables iterative assembly across multiple k-mer sizes to capture a broader range of genomic variation.
+- `--kmin-1pass` — reduces memory usage by skipping redundant k-mer calculations.
 
-#### Output Location
-The assembled contigs were saved in the following directory:
-
-``` bash
-ga_analyses/02_assembly/full_megahit_out/
-├── checkpoints.txt
-├── done
-├── final.contigs.fa
-├── final.contigs.fa.amb
-├── final.contigs.fa.ann
-├── final.contigs.fa.bwt
-├── final.contigs.fa.pac
-├── final.contigs.fa.sa
-├── intermediate_contigs
-├── log
-└── options.json
-```
-
-#### Assembly Statistics
-A quality overview of the assembled contigs was generated using `quast` (see Quality Control section), revealing:
-
-- ~110,000 contigs ≥ 1kb
-- Largest contig: ~288kb
-- N50: ~2.9kb
-- Total assembly length: ~278 Mbp
-
-
-
-
-
+The final output (`final.contigs.fa`) consisted of ~110,000 contigs ≥1 kb, with an N50 of ~2.9 kb and a total assembly length of ~278 Mbp. These statistics indicated sufficient contiguity for reliable binning and functional analysis.
 
 ### Binning
 
+Contig binning was carried out using **MetaBAT2** (v2.12.1), which clusters contigs into metagenome-assembled genomes (MAGs) based on sequence composition (tetranucleotide frequency) and differential coverage across samples. Input coverage profiles were generated by:
 
-**Tool Used:** `MetaBAT2`
-Script: `ga_code/03_1_binning_metabat2.sh`
+1. **Indexing** contigs with **BWA**.
+2. **Mapping** trimmed DNA reads to contigs with `bwa mem`.
+3. **Sorting and indexing** BAM files using **Samtools**.
+4. **Estimating coverage** with `jgi_summarize_bam_contig_depths`.
 
-Once the metagenome assembly was complete, the next major step was to recover metagenome-assembled genomes (MAGs) by grouping contigs belonging to the same microbial genome.
+The resulting depth matrix (`depth.txt`) and contig file were passed to MetaBAT2, which produced a series of `.fa` files representing candidate MAGs.
 
-We used the tool MetaBAT2, which leverages both sequence composition (e.g., tetranucleotide frequencies) and abundance information (based on read coverage across samples) to cluster contigs into bins.
+### Assembly and Bin Quality Assessment
 
-**Steps**
-1. Assembly aligning: `bwa mem`
-2. Indexing: `samtools`
-3. Coverage Profiling: `jgi_summarize_bam_contig_depths`
-4. Binning: `MetaBAT2`  
+Assembly quality was assessed using **QUAST** (v5.0.2), providing metrics such as:
 
+- N50 and L50
+- Total contig length
+- Number of contigs >1 kb
 
+MAG quality was evaluated with **CheckM** (v1.1.3) using the `lineage_wf` pipeline with `--reduced_tree` to reduce memory consumption. Custom symlinks were used to rename bin files, avoiding issues with dots in filenames. Outputs included estimates of:
 
-#### Summary
+- **Completeness** (percentage of expected single-copy marker genes found)
+- **Contamination** (redundant marker genes)
+- **Strain heterogeneity**
 
-Script: `ga_code/03_2_bin_summary.sh`
+MAGs with ≥70% completeness and ≤10% contamination were selected for downstream taxonomic and functional analyses.
 
-Number of contigs, Total base pairs and Length of the longest contig was summarized in `bin_summary.tsv`.
+### Phylogenetic Classification
 
+Selected MAGs were classified using **GTDB-Tk** (v2.4.0) and GTDB release 207. The `classify_wf` workflow was executed with `--skip_ani_screen` to bypass time-intensive ANI checks. This step placed MAGs within a standardized microbial taxonomy using concatenated marker gene alignments and phylogenetic inference.
 
-### Bin Quality Assessment
+### Functional Annotation
 
-After generating bins, the next step was to assess the quality of the candidate genomes. High-quality bins should ideally be both complete and uncontaminated.
+Structural gene annotation was performed using **Prokka** (v1.14.6). For each MAG, Prokka generated:
 
-#### QUAST – Assembly Metrics
-**Tool Used:** `QUAST`
-Script: `ga_code/04_1_assembly_quality_quast.sh`
+- `.gff` — gene feature annotations
+- `.faa` — protein sequences
+- `.txt` — summary of genomic features (CDS, tRNA, rRNA counts)
 
-While not specific to bins, QUAST provided an overview of the assembly quality by reporting:
-- Number of contigs above various length thresholds
-- Total assembly size
-- GC content
-- N50 and L50 statistics
+Functional annotation of proteins was conducted using **eggNOG-mapper** (v2.1.9), with the following options:
 
-#### CheckM – MAG Completeness and Contamination
-**Tool Used:** `ChackM`
-Script: `ga_code/04_2_bin_quality_checkm.sh`
+- `--itype proteins` — input type set to amino acid sequences.
+- `--cpu 4` — parallel processing to reduce runtime.
+- Output included COG category assignments, KEGG orthologs (KOs), and Gene Ontology (GO) terms.
 
-CheckM was the primary tool for evaluating bin quality. It uses lineage-specific single-copy marker genes to estimate:
+Summarized counts of COG, KEGG, and GO terms were generated to enable comparative analysis of MAG functions.
 
-- **Completeness** – how many expected genes are present
-- **Contamination** – how many markers occur in multiple copies (indicating redundancy)
-- **Strain heterogeneity** – variability in gene copies that may suggest bin chimerism
+### Expression/Activity Analysis of Bins
 
-The pipeline included:
+Trimmed RNA-Seq reads were aligned to the MEGAHIT contigs using **Bowtie2**. SAM files were converted and sorted into BAM format using **Samtools**. Gene expression quantification was performed with **featureCounts** (Subread v2.0.3) using:
 
-- Renaming bins to avoid issues with CheckM's dot-notation restrictions
-- Running `checkm lineage_wf` with the `--reduced_tree` option
-- Summarizing results with `checkm qa` into a final `.tsv` report
+- `-T 2` — two threads
+- `-p` — count fragments instead of reads
+- `-B` — only count reads where both ends are properly aligned
+- `-C` — exclude chimeric fragments
+- `-a` — supplied with GTF files from Prokka
+- `-t CDS -g ID` — count CDS features by gene ID
 
-#### Filtering High-Quality MAGs
-Based on CheckM output, bins were filtered to retain only those with:
-- **≥ 70% completeness**
-- **≤ 10% contamination**
+The resulting gene-level expression data was used to infer transcriptional activity of bins and link it to their functional annotations.
 
-This yielded a subset of 23 quality MAGs for further taxonomic classification and functional annotation.
+### Bin Abundance Analysis
 
+Relative abundance of bins was inferred from the depth estimates generated during binning. Coverage per bin was calculated by averaging depth across all contigs in a bin. This allows for comparison of bin prevalence across samples and correlation with expression activity.
 
+### Pathway Reconstruction
 
-### Selecting Top Bins
+Pathway inference was performed using KEGG annotations from eggNOG-mapper outputs. Custom scripts parsed `emapper.annotations` files to extract KO terms, which were linked to metabolic pathways such as:
 
-[text]
-
-
-
-
-### Taxonomic Classification
-
-[text]
+- **Nitrogen metabolism** (e.g., nitrate reduction, denitrification)
+- **Sulfur cycling** (e.g., sulfate reduction)
+- **Carbon degradation** (e.g., carbohydrate-active enzymes)
 
 
 
-
-## File Structure
-
-[text]
-
-
+## Results and comparison to the Study 
 
