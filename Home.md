@@ -157,6 +157,17 @@ MAG quality was evaluated with CheckM (v1.1.3) using the `lineage_wf` pipeline w
 
 MAGs with ≥70% completeness and ≤10% contamination were selected for downstream taxonomic and functional analyses.
 
+#### Summary of High-Quality MAGs
+
+| Bin ID  | Taxonomic Lineage                    | Completeness (%) | Contamination (%) | Strain Heterogeneity (%) | Genome Size (bp) | Predicted Genes | Coding Density (%) |
+|---------|---------------------------------------|------------------|--------------------|---------------------------|-------------------|------------------|---------------------|
+| bin_15  | k__Bacteria (UID3187)                 | 89.69            | 5.98               | 20.0                      | 2342281           | 2401             | 89.91               |
+| bin_16  | k__Bacteria (UID2495)                 | 86.81            | 0.00               | 0.0                       | 1560085           | 1559             | 95.58               |
+| bin_20  | k__Bacteria (UID3187)                 | 91.10            | 3.42               | 0.0                       | 2363084           | 2430             | 90.61               |
+| bin_26  | c__Gammaproteobacteria (UID4274)      | 98.42            | 4.17               | 0.0                       | 2556926           | 2496             | 90.40               |
+| bin_27  | k__Bacteria (UID2495)                 | 94.41            | 0.00               | 0.0                       | 2633482           | 2322             
+
+
 ### Phylogenetic Classification
 
 Selected MAGs were classified using GTDB-Tk (v2.4.0) and GTDB release 207. The `classify_wf` workflow was executed with `--skip_ani_screen` to bypass time-intensive ANI checks. This step placed MAGs within a standardized microbial taxonomy using concatenated marker gene alignments and phylogenetic inference.
