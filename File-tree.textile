@@ -1,4 +1,4 @@
-### Home
+## Personal folder
 
 Snapshot (2025-04-25 14:27)
 ``` bash
@@ -77,7 +77,7 @@ Snapshot (2025-04-25 14:27)
     └── trimmed_data
 ```
 
-### Uppmax2025-3-3/nobackup/
+### Project Folder
 ``` bash
 
 ```
