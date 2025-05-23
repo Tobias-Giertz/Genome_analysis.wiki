@@ -55,18 +55,76 @@ The project data will be stored on my personal Github. Metadata will be organize
 
 ``` css
 genome_analyses/
-├── ga_analyses/
-│   ├── 01_preprocessing/
-│   ├── 02_assembly/
-│   ├── 03_binning/
-│   ├── 04_annotation/
-│   └── 05_expression/
-├── ga_code/
-|   ├── ga_slurm_logs/
-├── ga_data/
-│   ├── raw_data/
-|   |   ├── DNA_trimmed/
-|   |   ├── RNA_untrimmed/
-│   ├── trimmed_data/
-│   └── metadata/
+├── ga_analyses
+│   ├── 01_preprocessing
+│   │   ├── fastqc_compare
+│   │   └── fastqc_trim
+│   ├── 02_alignment
+│   ├── 02_assembly
+│   │   └── full_megahit_out
+│   │       └── intermediate_contigs
+│   ├── 03_counts
+│   ├── 04_quality_control
+│   ├── 05_selected_bins
+│   │   ├── gtdbtk_out
+│   │   └── top_bins_fa
+│   ├── 06_annotations
+│   │   ├── bin_15_prokka
+│   │   ├── bin_16_prokka
+│   │   ├── bin_20_prokka
+│   │   ├── bin_26_prokka
+│   │   ├── bin_27_prokka
+│   │   ├── bin_32_prokka
+│   │   ├── bin_33_prokka
+│   │   ├── bin_36_prokka
+│   │   ├── bin_37_prokka
+│   │   ├── bin_39_prokka
+│   │   ├── bin_3_prokka
+│   │   ├── bin_41_prokka
+│   │   ├── bin_42_prokka
+│   │   ├── bin_46_prokka
+│   │   ├── bin_47_prokka
+│   │   ├── bin_49_prokka
+│   │   ├── bin_4_prokka
+│   │   ├── bin_50_prokka
+│   │   ├── bin_57_prokka
+│   │   ├── bin_62_prokka
+│   │   ├── bin_65_prokka
+│   │   ├── bin_6_prokka
+│   │   └── bin_80_prokka
+│   └── 07_eggnog
+│       ├── bin_15_eggnog
+│       ├── bin_16_eggnog
+│       ├── bin_20_eggnog
+│       ├── bin_26_eggnog
+│       ├── bin_27_eggnog
+│       ├── bin_32_eggnog
+│       ├── bin_33_eggnog
+│       ├── bin_36_eggnog
+│       ├── bin_37_eggnog
+│       ├── bin_39_eggnog
+│       ├── bin_3_eggnog
+│       ├── bin_41_eggnog
+│       ├── bin_42_eggnog
+│       ├── bin_46_eggnog
+│       ├── bin_47_eggnog
+│       ├── bin_49_eggnog
+│       ├── bin_4_eggnog
+│       ├── bin_50_eggnog
+│       ├── bin_57_eggnog
+│       ├── bin_62_eggnog
+│       ├── bin_65_eggnog
+│       ├── bin_6_eggnog
+│       ├── bin_80_eggnog
+│       └── summaries
+│           └── kegg_mapper_format
+├── ga_code
+│   └── ga_slurm_logs
+└── ga_data
+    ├── raw_data
+    │   ├── DNA_trimmed
+    │   └── RNA_untrimmed
+    ├── reference
+    │   └── index
+    └── trimmed_data
 ```
