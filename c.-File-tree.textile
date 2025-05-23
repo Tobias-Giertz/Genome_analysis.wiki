@@ -1,6 +1,7 @@
 ## Personal folder
 
-Snapshot (2025-04-25 14:27)
+Snapshot (2025-05-23 09:12)
+
 ``` bash
 ├── ga_analyses
 │   ├── 01_preprocessing
@@ -77,7 +78,11 @@ Snapshot (2025-04-25 14:27)
     └── trimmed_data
 ```
 
+
 ### Project Folder
+
+Snapshot (2025-05-23 09:12)
+
 ``` bash
 ├── 03_binning
 ├── 04_1_quast
@@ -2418,3 +2423,4 @@ Snapshot (2025-04-25 14:27)
 │           └── bin
 └── gtdbtk_data
 ```
+
