@@ -79,5 +79,2342 @@ Snapshot (2025-04-25 14:27)
 
 ### Project Folder
 ``` bash
-
+├── 03_binning
+├── 04_1_quast
+│   ├── basic_stats
+│   └── icarus_viewers
+├── 04_2_checkm
+│   ├── bins
+│   │   ├── bin_1
+│   │   ├── bin.1
+│   │   ├── bin_10
+│   │   ├── bin.10
+│   │   ├── bin_11
+│   │   ├── bin.11
+│   │   ├── bin_12
+│   │   ├── bin.12
+│   │   ├── bin_13
+│   │   ├── bin.13
+│   │   ├── bin_14
+│   │   ├── bin.14
+│   │   ├── bin_15
+│   │   ├── bin.15
+│   │   ├── bin_16
+│   │   ├── bin.16
+│   │   ├── bin_17
+│   │   ├── bin.17
+│   │   ├── bin_18
+│   │   ├── bin.18
+│   │   ├── bin_19
+│   │   ├── bin.19
+│   │   ├── bin_2
+│   │   ├── bin.2
+│   │   ├── bin_20
+│   │   ├── bin.20
+│   │   ├── bin_21
+│   │   ├── bin.21
+│   │   ├── bin_22
+│   │   ├── bin.22
+│   │   ├── bin_23
+│   │   ├── bin.23
+│   │   ├── bin_24
+│   │   ├── bin.24
+│   │   ├── bin_25
+│   │   ├── bin.25
+│   │   ├── bin_26
+│   │   ├── bin.26
+│   │   ├── bin_27
+│   │   ├── bin.27
+│   │   ├── bin_28
+│   │   ├── bin.28
+│   │   ├── bin_29
+│   │   ├── bin.29
+│   │   ├── bin_3
+│   │   ├── bin.3
+│   │   ├── bin_30
+│   │   ├── bin.30
+│   │   ├── bin_31
+│   │   ├── bin.31
+│   │   ├── bin_32
+│   │   ├── bin.32
+│   │   ├── bin_33
+│   │   ├── bin.33
+│   │   ├── bin_34
+│   │   ├── bin.34
+│   │   ├── bin_35
+│   │   ├── bin.35
+│   │   ├── bin_36
+│   │   ├── bin.36
+│   │   ├── bin_37
+│   │   ├── bin.37
+│   │   ├── bin_38
+│   │   ├── bin.38
+│   │   ├── bin_39
+│   │   ├── bin.39
+│   │   ├── bin_4
+│   │   ├── bin.4
+│   │   ├── bin_40
+│   │   ├── bin.40
+│   │   ├── bin_41
+│   │   ├── bin.41
+│   │   ├── bin_42
+│   │   ├── bin.42
+│   │   ├── bin_43
+│   │   ├── bin.43
+│   │   ├── bin_44
+│   │   ├── bin.44
+│   │   ├── bin_45
+│   │   ├── bin.45
+│   │   ├── bin_46
+│   │   ├── bin.46
+│   │   ├── bin_47
+│   │   ├── bin.47
+│   │   ├── bin_48
+│   │   ├── bin.48
+│   │   ├── bin_49
+│   │   ├── bin.49
+│   │   ├── bin_5
+│   │   ├── bin.5
+│   │   ├── bin_50
+│   │   ├── bin.50
+│   │   ├── bin_51
+│   │   ├── bin.51
+│   │   ├── bin_52
+│   │   ├── bin.52
+│   │   ├── bin_53
+│   │   ├── bin.53
+│   │   ├── bin_54
+│   │   ├── bin.54
+│   │   ├── bin_55
+│   │   ├── bin.55
+│   │   ├── bin_56
+│   │   ├── bin.56
+│   │   ├── bin_57
+│   │   ├── bin.57
+│   │   ├── bin_58
+│   │   ├── bin.58
+│   │   ├── bin_59
+│   │   ├── bin.59
+│   │   ├── bin_6
+│   │   ├── bin.6
+│   │   ├── bin_60
+│   │   ├── bin.60
+│   │   ├── bin_61
+│   │   ├── bin.61
+│   │   ├── bin_62
+│   │   ├── bin.62
+│   │   ├── bin_63
+│   │   ├── bin.63
+│   │   ├── bin_64
+│   │   ├── bin.64
+│   │   ├── bin_65
+│   │   ├── bin.65
+│   │   ├── bin_66
+│   │   ├── bin.66
+│   │   ├── bin_67
+│   │   ├── bin.67
+│   │   ├── bin_68
+│   │   ├── bin.68
+│   │   ├── bin_69
+│   │   ├── bin.69
+│   │   ├── bin_7
+│   │   ├── bin.7
+│   │   ├── bin_70
+│   │   ├── bin.70
+│   │   ├── bin_71
+│   │   ├── bin.71
+│   │   ├── bin_72
+│   │   ├── bin.72
+│   │   ├── bin_73
+│   │   ├── bin.73
+│   │   ├── bin_74
+│   │   ├── bin.74
+│   │   ├── bin_75
+│   │   ├── bin.75
+│   │   ├── bin_76
+│   │   ├── bin.76
+│   │   ├── bin_77
+│   │   ├── bin.77
+│   │   ├── bin_78
+│   │   ├── bin.78
+│   │   ├── bin_79
+│   │   ├── bin.79
+│   │   ├── bin_8
+│   │   ├── bin.8
+│   │   ├── bin_80
+│   │   ├── bin.80
+│   │   ├── bin_81
+│   │   ├── bin.81
+│   │   ├── bin_9
+│   │   └── bin.9
+│   ├── checkm_input
+│   └── storage
+│       ├── aai_qa
+│       │   ├── bin_1
+│       │   ├── bin_10
+│       │   ├── bin_12
+│       │   ├── bin_15
+│       │   ├── bin_17
+│       │   ├── bin_18
+│       │   ├── bin_20
+│       │   ├── bin_21
+│       │   ├── bin_22
+│       │   ├── bin_23
+│       │   ├── bin_24
+│       │   ├── bin_25
+│       │   ├── bin_26
+│       │   ├── bin_28
+│       │   ├── bin_29
+│       │   ├── bin_3
+│       │   ├── bin_32
+│       │   ├── bin_33
+│       │   ├── bin_34
+│       │   ├── bin_36
+│       │   ├── bin_37
+│       │   ├── bin_39
+│       │   ├── bin_4
+│       │   ├── bin_40
+│       │   ├── bin_41
+│       │   ├── bin_42
+│       │   ├── bin_44
+│       │   ├── bin_45
+│       │   ├── bin_46
+│       │   ├── bin_47
+│       │   ├── bin_49
+│       │   ├── bin_5
+│       │   ├── bin_51
+│       │   ├── bin_52
+│       │   ├── bin_53
+│       │   ├── bin_54
+│       │   ├── bin_57
+│       │   ├── bin_58
+│       │   ├── bin_59
+│       │   ├── bin_6
+│       │   ├── bin_61
+│       │   ├── bin_64
+│       │   ├── bin_65
+│       │   ├── bin_68
+│       │   ├── bin_71
+│       │   ├── bin_72
+│       │   ├── bin_73
+│       │   ├── bin_78
+│       │   ├── bin_79
+│       │   └── bin_80
+│       ├── bins
+│       │   ├── bin_1
+│       │   ├── bin.1
+│       │   ├── bin_10
+│       │   ├── bin_11
+│       │   ├── bin_12
+│       │   ├── bin_13
+│       │   ├── bin_14
+│       │   ├── bin_15
+│       │   ├── bin_16
+│       │   ├── bin_17
+│       │   ├── bin_18
+│       │   ├── bin_19
+│       │   ├── bin_2
+│       │   ├── bin_20
+│       │   ├── bin_21
+│       │   ├── bin_22
+│       │   ├── bin_23
+│       │   ├── bin_24
+│       │   ├── bin_25
+│       │   ├── bin_26
+│       │   ├── bin_27
+│       │   ├── bin_28
+│       │   ├── bin_29
+│       │   ├── bin_3
+│       │   ├── bin_30
+│       │   ├── bin_31
+│       │   ├── bin_32
+│       │   ├── bin_33
+│       │   ├── bin_34
+│       │   ├── bin_35
+│       │   ├── bin_36
+│       │   ├── bin_37
+│       │   ├── bin_38
+│       │   ├── bin_39
+│       │   ├── bin_4
+│       │   ├── bin_40
+│       │   ├── bin_41
+│       │   ├── bin_42
+│       │   ├── bin_43
+│       │   ├── bin_44
+│       │   ├── bin_45
+│       │   ├── bin_46
+│       │   ├── bin_47
+│       │   ├── bin_48
+│       │   ├── bin_49
+│       │   ├── bin_5
+│       │   ├── bin_50
+│       │   ├── bin_51
+│       │   ├── bin_52
+│       │   ├── bin_53
+│       │   ├── bin_54
+│       │   ├── bin_55
+│       │   ├── bin_56
+│       │   ├── bin_57
+│       │   ├── bin_58
+│       │   ├── bin_59
+│       │   ├── bin_6
+│       │   ├── bin_60
+│       │   ├── bin_61
+│       │   ├── bin_62
+│       │   ├── bin_63
+│       │   ├── bin_64
+│       │   ├── bin_65
+│       │   ├── bin_66
+│       │   ├── bin_67
+│       │   ├── bin_68
+│       │   ├── bin_69
+│       │   ├── bin_7
+│       │   ├── bin_70
+│       │   ├── bin_71
+│       │   ├── bin_72
+│       │   ├── bin_73
+│       │   ├── bin_74
+│       │   ├── bin_75
+│       │   ├── bin_76
+│       │   ├── bin_77
+│       │   ├── bin_78
+│       │   ├── bin_79
+│       │   ├── bin_8
+│       │   ├── bin_80
+│       │   ├── bin_81
+│       │   └── bin_9
+│       ├── bin_stats_ext
+│       ├── storage
+│       │   └── aai_qa
+│       │       ├── bin_1
+│       │       ├── bin_10
+│       │       ├── bin_12
+│       │       ├── bin_15
+│       │       ├── bin_17
+│       │       ├── bin_18
+│       │       ├── bin_20
+│       │       ├── bin_21
+│       │       ├── bin_22
+│       │       ├── bin_23
+│       │       ├── bin_24
+│       │       ├── bin_25
+│       │       ├── bin_26
+│       │       ├── bin_28
+│       │       ├── bin_29
+│       │       ├── bin_3
+│       │       ├── bin_32
+│       │       ├── bin_33
+│       │       ├── bin_34
+│       │       ├── bin_36
+│       │       ├── bin_37
+│       │       ├── bin_39
+│       │       ├── bin_4
+│       │       ├── bin_40
+│       │       ├── bin_41
+│       │       ├── bin_42
+│       │       ├── bin_44
+│       │       ├── bin_45
+│       │       ├── bin_46
+│       │       ├── bin_47
+│       │       ├── bin_49
+│       │       ├── bin_5
+│       │       ├── bin_51
+│       │       ├── bin_52
+│       │       ├── bin_53
+│       │       ├── bin_54
+│       │       ├── bin_57
+│       │       ├── bin_58
+│       │       ├── bin_59
+│       │       ├── bin_6
+│       │       ├── bin_61
+│       │       ├── bin_64
+│       │       ├── bin_65
+│       │       ├── bin_68
+│       │       ├── bin_71
+│       │       ├── bin_72
+│       │       ├── bin_73
+│       │       ├── bin_78
+│       │       ├── bin_79
+│       │       └── bin_80
+│       └── tree
+├── 05_gtdbtk
+│   ├── align
+│   ├── classify
+│   └── identify
+├── checkm_db
+│   └── 2015_01_16
+│       ├── distributions
+│       ├── genome_tree
+│       │   ├── genome_tree_full.refpkg
+│       │   └── genome_tree_reduced.refpkg
+│       ├── hmms
+│       ├── hmms_ssu
+│       ├── img
+│       ├── pfam
+│       └── test_data
+├── envs
+│   └── gtdbtk_env
+│       ├── bin
+│       ├── compiler_compat
+│       ├── conda-meta
+│       ├── include
+│       │   ├── boost
+│       │   │   ├── accumulators
+│       │   │   │   ├── framework
+│       │   │   │   │   ├── accumulators
+│       │   │   │   │   └── parameters
+│       │   │   │   ├── numeric
+│       │   │   │   │   ├── detail
+│       │   │   │   │   └── functional
+│       │   │   │   └── statistics
+│       │   │   │       ├── parameters
+│       │   │   │       └── variates
+│       │   │   ├── algorithm
+│       │   │   │   ├── cxx11
+│       │   │   │   ├── cxx14
+│       │   │   │   ├── cxx17
+│       │   │   │   ├── searching
+│       │   │   │   │   └── detail
+│       │   │   │   └── string
+│       │   │   │       ├── detail
+│       │   │   │       └── std
+│       │   │   ├── align
+│       │   │   │   └── detail
+│       │   │   ├── archive
+│       │   │   │   ├── detail
+│       │   │   │   ├── impl
+│       │   │   │   └── iterators
+│       │   │   ├── asio
+│       │   │   │   ├── detail
+│       │   │   │   │   └── impl
+│       │   │   │   ├── generic
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── impl
+│       │   │   │   ├── impl
+│       │   │   │   ├── ip
+│       │   │   │   │   ├── detail
+│       │   │   │   │   │   └── impl
+│       │   │   │   │   └── impl
+│       │   │   │   ├── local
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── impl
+│       │   │   │   ├── posix
+│       │   │   │   ├── ssl
+│       │   │   │   │   ├── detail
+│       │   │   │   │   │   └── impl
+│       │   │   │   │   └── impl
+│       │   │   │   ├── ts
+│       │   │   │   └── windows
+│       │   │   ├── assign
+│       │   │   │   └── std
+│       │   │   ├── atomic
+│       │   │   │   └── detail
+│       │   │   │       └── type_traits
+│       │   │   ├── beast
+│       │   │   │   ├── core
+│       │   │   │   │   ├── detail
+│       │   │   │   │   │   └── impl
+│       │   │   │   │   └── impl
+│       │   │   │   ├── _experimental
+│       │   │   │   │   ├── http
+│       │   │   │   │   │   └── impl
+│       │   │   │   │   ├── test
+│       │   │   │   │   │   └── impl
+│       │   │   │   │   └── unit_test
+│       │   │   │   │       └── detail
+│       │   │   │   ├── http
+│       │   │   │   │   ├── detail
+│       │   │   │   │   └── impl
+│       │   │   │   ├── ssl
+│       │   │   │   ├── websocket
+│       │   │   │   │   ├── detail
+│       │   │   │   │   └── impl
+│       │   │   │   └── zlib
+│       │   │   │       ├── detail
+│       │   │   │       └── impl
+│       │   │   ├── bimap
+│       │   │   │   ├── container_adaptor
+│       │   │   │   │   ├── detail
+│       │   │   │   │   └── support
+│       │   │   │   ├── detail
+│       │   │   │   │   ├── debug
+│       │   │   │   │   └── test
+│       │   │   │   ├── property_map
+│       │   │   │   ├── relation
+│       │   │   │   │   ├── detail
+│       │   │   │   │   └── support
+│       │   │   │   ├── support
+│       │   │   │   ├── tags
+│       │   │   │   │   └── support
+│       │   │   │   └── views
+│       │   │   ├── bind
+│       │   │   ├── callable_traits
+│       │   │   │   └── detail
+│       │   │   │       ├── polyfills
+│       │   │   │       └── unguarded
+│       │   │   ├── chrono
+│       │   │   │   ├── detail
+│       │   │   │   │   ├── inlined
+│       │   │   │   │   │   ├── mac
+│       │   │   │   │   │   ├── posix
+│       │   │   │   │   │   └── win
+│       │   │   │   │   └── no_warning
+│       │   │   │   ├── io
+│       │   │   │   │   └── utility
+│       │   │   │   ├── io_v1
+│       │   │   │   └── typeof
+│       │   │   │       └── boost
+│       │   │   │           └── chrono
+│       │   │   ├── circular_buffer
+│       │   │   ├── compatibility
+│       │   │   │   └── cpp_c_headers
+│       │   │   ├── compute
+│       │   │   │   ├── algorithm
+│       │   │   │   │   └── detail
+│       │   │   │   ├── allocator
+│       │   │   │   ├── async
+│       │   │   │   ├── container
+│       │   │   │   │   └── detail
+│       │   │   │   ├── detail
+│       │   │   │   ├── exception
+│       │   │   │   ├── experimental
+│       │   │   │   ├── functional
+│       │   │   │   │   └── detail
+│       │   │   │   ├── image
+│       │   │   │   ├── interop
+│       │   │   │   │   ├── eigen
+│       │   │   │   │   ├── opencv
+│       │   │   │   │   ├── opengl
+│       │   │   │   │   ├── qt
+│       │   │   │   │   └── vtk
+│       │   │   │   ├── iterator
+│       │   │   │   │   └── detail
+│       │   │   │   ├── lambda
+│       │   │   │   ├── memory
+│       │   │   │   ├── random
+│       │   │   │   ├── types
+│       │   │   │   ├── type_traits
+│       │   │   │   │   └── detail
+│       │   │   │   └── utility
+│       │   │   ├── concept
+│       │   │   │   └── detail
+│       │   │   ├── concept_check
+│       │   │   ├── config
+│       │   │   │   ├── abi
+│       │   │   │   ├── compiler
+│       │   │   │   ├── detail
+│       │   │   │   ├── no_tr1
+│       │   │   │   ├── platform
+│       │   │   │   └── stdlib
+│       │   │   ├── container
+│       │   │   │   ├── detail
+│       │   │   │   └── pmr
+│       │   │   ├── container_hash
+│       │   │   │   └── detail
+│       │   │   ├── context
+│       │   │   │   ├── detail
+│       │   │   │   ├── posix
+│       │   │   │   └── windows
+│       │   │   ├── contract
+│       │   │   │   ├── core
+│       │   │   │   └── detail
+│       │   │   │       ├── condition
+│       │   │   │       ├── inlined
+│       │   │   │       │   ├── core
+│       │   │   │       │   └── detail
+│       │   │   │       ├── operation
+│       │   │   │       ├── preprocessor
+│       │   │   │       │   └── keyword
+│       │   │   │       │       └── utility
+│       │   │   │       └── type_traits
+│       │   │   ├── convert
+│       │   │   │   └── detail
+│       │   │   ├── core
+│       │   │   ├── coroutine
+│       │   │   │   ├── detail
+│       │   │   │   ├── posix
+│       │   │   │   └── windows
+│       │   │   ├── coroutine2
+│       │   │   │   └── detail
+│       │   │   ├── date_time
+│       │   │   │   ├── gregorian
+│       │   │   │   ├── local_time
+│       │   │   │   └── posix_time
+│       │   │   ├── detail
+│       │   │   │   └── winapi
+│       │   │   │       └── detail
+│       │   │   ├── dll
+│       │   │   │   └── detail
+│       │   │   │       ├── demangling
+│       │   │   │       ├── posix
+│       │   │   │       └── windows
+│       │   │   ├── dynamic_bitset
+│       │   │   │   └── detail
+│       │   │   ├── endian
+│       │   │   │   └── detail
+│       │   │   ├── exception
+│       │   │   │   └── detail
+│       │   │   ├── fiber
+│       │   │   │   ├── algo
+│       │   │   │   ├── cuda
+│       │   │   │   ├── detail
+│       │   │   │   ├── future
+│       │   │   │   │   └── detail
+│       │   │   │   ├── hip
+│       │   │   │   └── numa
+│       │   │   │       └── algo
+│       │   │   ├── filesystem
+│       │   │   │   └── detail
+│       │   │   ├── flyweight
+│       │   │   │   └── detail
+│       │   │   ├── format
+│       │   │   │   └── detail
+│       │   │   ├── function
+│       │   │   │   └── detail
+│       │   │   ├── functional
+│       │   │   │   ├── hash
+│       │   │   │   └── overloaded_function
+│       │   │   │       └── detail
+│       │   │   ├── function_types
+│       │   │   │   ├── config
+│       │   │   │   └── detail
+│       │   │   │       ├── classifier_impl
+│       │   │   │       ├── components_impl
+│       │   │   │       ├── encoding
+│       │   │   │       ├── pp_cc_loop
+│       │   │   │       ├── pp_retag_default_cc
+│       │   │   │       ├── pp_tags
+│       │   │   │       ├── pp_variate_loop
+│       │   │   │       └── synthesize_impl
+│       │   │   ├── fusion
+│       │   │   │   ├── adapted
+│       │   │   │   │   ├── adt
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   ├── array
+│       │   │   │   │   ├── boost_array
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   ├── boost_tuple
+│       │   │   │   │   │   ├── detail
+│       │   │   │   │   │   └── mpl
+│       │   │   │   │   ├── mpl
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   ├── std_array
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   ├── std_tuple
+│       │   │   │   │   │   ├── detail
+│       │   │   │   │   │   └── mpl
+│       │   │   │   │   └── struct
+│       │   │   │   │       └── detail
+│       │   │   │   │           └── preprocessor
+│       │   │   │   ├── algorithm
+│       │   │   │   │   ├── auxiliary
+│       │   │   │   │   ├── iteration
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   │       └── preprocessed
+│       │   │   │   │   ├── query
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   └── transformation
+│       │   │   │   │       └── detail
+│       │   │   │   │           └── preprocessed
+│       │   │   │   ├── container
+│       │   │   │   │   ├── deque
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   │       └── cpp03
+│       │   │   │   │   │           └── preprocessed
+│       │   │   │   │   ├── generation
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   │       └── preprocessed
+│       │   │   │   │   ├── list
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   │       └── cpp03
+│       │   │   │   │   │           └── preprocessed
+│       │   │   │   │   ├── map
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   │       └── cpp03
+│       │   │   │   │   │           └── preprocessed
+│       │   │   │   │   ├── set
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   │       └── cpp03
+│       │   │   │   │   │           └── preprocessed
+│       │   │   │   │   └── vector
+│       │   │   │   │       └── detail
+│       │   │   │   │           └── cpp03
+│       │   │   │   │               └── preprocessed
+│       │   │   │   ├── functional
+│       │   │   │   │   ├── adapter
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   ├── generation
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   └── invocation
+│       │   │   │   │       └── detail
+│       │   │   │   ├── include
+│       │   │   │   ├── iterator
+│       │   │   │   │   ├── detail
+│       │   │   │   │   └── mpl
+│       │   │   │   ├── mpl
+│       │   │   │   │   └── detail
+│       │   │   │   ├── sequence
+│       │   │   │   │   ├── comparison
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   ├── intrinsic
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   └── io
+│       │   │   │   │       └── detail
+│       │   │   │   ├── support
+│       │   │   │   │   └── detail
+│       │   │   │   ├── tuple
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── preprocessed
+│       │   │   │   └── view
+│       │   │   │       ├── detail
+│       │   │   │       ├── filter_view
+│       │   │   │       │   └── detail
+│       │   │   │       ├── flatten_view
+│       │   │   │       ├── iterator_range
+│       │   │   │       │   └── detail
+│       │   │   │       ├── joint_view
+│       │   │   │       │   └── detail
+│       │   │   │       ├── nview
+│       │   │   │       │   └── detail
+│       │   │   │       │       └── cpp03
+│       │   │   │       ├── repetitive_view
+│       │   │   │       │   └── detail
+│       │   │   │       ├── reverse_view
+│       │   │   │       │   └── detail
+│       │   │   │       ├── single_view
+│       │   │   │       │   └── detail
+│       │   │   │       ├── transform_view
+│       │   │   │       │   └── detail
+│       │   │   │       └── zip_view
+│       │   │   │           └── detail
+│       │   │   ├── geometry
+│       │   │   │   ├── algorithms
+│       │   │   │   │   ├── detail
+│       │   │   │   │   │   ├── buffer
+│       │   │   │   │   │   ├── centroid
+│       │   │   │   │   │   ├── closest_feature
+│       │   │   │   │   │   ├── comparable_distance
+│       │   │   │   │   │   ├── covered_by
+│       │   │   │   │   │   ├── disjoint
+│       │   │   │   │   │   ├── distance
+│       │   │   │   │   │   ├── envelope
+│       │   │   │   │   │   ├── equals
+│       │   │   │   │   │   ├── expand
+│       │   │   │   │   │   ├── intersection
+│       │   │   │   │   │   ├── intersects
+│       │   │   │   │   │   ├── is_simple
+│       │   │   │   │   │   ├── is_valid
+│       │   │   │   │   │   ├── overlaps
+│       │   │   │   │   │   ├── overlay
+│       │   │   │   │   │   ├── relate
+│       │   │   │   │   │   ├── relation
+│       │   │   │   │   │   ├── sections
+│       │   │   │   │   │   ├── touches
+│       │   │   │   │   │   ├── turns
+│       │   │   │   │   │   └── within
+│       │   │   │   │   └── dispatch
+│       │   │   │   ├── arithmetic
+│       │   │   │   ├── core
+│       │   │   │   ├── formulas
+│       │   │   │   ├── geometries
+│       │   │   │   │   ├── adapted
+│       │   │   │   │   │   ├── boost_polygon
+│       │   │   │   │   │   └── boost_range
+│       │   │   │   │   ├── concepts
+│       │   │   │   │   └── register
+│       │   │   │   ├── index
+│       │   │   │   │   ├── adaptors
+│       │   │   │   │   └── detail
+│       │   │   │   │       ├── algorithms
+│       │   │   │   │       └── rtree
+│       │   │   │   │           ├── kmeans
+│       │   │   │   │           ├── linear
+│       │   │   │   │           ├── node
+│       │   │   │   │           ├── quadratic
+│       │   │   │   │           ├── rstar
+│       │   │   │   │           ├── utilities
+│       │   │   │   │           └── visitors
+│       │   │   │   ├── io
+│       │   │   │   │   ├── dsv
+│       │   │   │   │   ├── svg
+│       │   │   │   │   └── wkt
+│       │   │   │   │       └── detail
+│       │   │   │   ├── iterators
+│       │   │   │   │   ├── detail
+│       │   │   │   │   │   ├── point_iterator
+│       │   │   │   │   │   └── segment_iterator
+│       │   │   │   │   └── dispatch
+│       │   │   │   ├── multi
+│       │   │   │   │   ├── algorithms
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   │       ├── overlay
+│       │   │   │   │   │       └── sections
+│       │   │   │   │   ├── core
+│       │   │   │   │   ├── geometries
+│       │   │   │   │   │   ├── concepts
+│       │   │   │   │   │   └── register
+│       │   │   │   │   ├── io
+│       │   │   │   │   │   ├── dsv
+│       │   │   │   │   │   └── wkt
+│       │   │   │   │   │       └── detail
+│       │   │   │   │   ├── strategies
+│       │   │   │   │   │   └── cartesian
+│       │   │   │   │   └── views
+│       │   │   │   │       └── detail
+│       │   │   │   ├── policies
+│       │   │   │   │   ├── is_valid
+│       │   │   │   │   ├── relate
+│       │   │   │   │   └── robustness
+│       │   │   │   ├── srs
+│       │   │   │   │   └── projections
+│       │   │   │   │       ├── impl
+│       │   │   │   │       └── proj
+│       │   │   │   ├── strategies
+│       │   │   │   │   ├── agnostic
+│       │   │   │   │   ├── cartesian
+│       │   │   │   │   ├── concepts
+│       │   │   │   │   ├── geographic
+│       │   │   │   │   ├── spherical
+│       │   │   │   │   └── transform
+│       │   │   │   ├── util
+│       │   │   │   └── views
+│       │   │   │       └── detail
+│       │   │   │           └── boundary_view
+│       │   │   ├── gil
+│       │   │   │   ├── concepts
+│       │   │   │   │   └── detail
+│       │   │   │   ├── extension
+│       │   │   │   │   ├── dynamic_image
+│       │   │   │   │   ├── io
+│       │   │   │   │   │   ├── bmp
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── jpeg
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── png
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── pnm
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── raw
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── targa
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   └── tiff
+│       │   │   │   │   │       └── detail
+│       │   │   │   │   ├── numeric
+│       │   │   │   │   └── toolbox
+│       │   │   │   │       ├── color_converters
+│       │   │   │   │       ├── color_spaces
+│       │   │   │   │       ├── image_types
+│       │   │   │   │       └── metafunctions
+│       │   │   │   └── io
+│       │   │   ├── graph
+│       │   │   │   ├── detail
+│       │   │   │   ├── distributed
+│       │   │   │   │   ├── adjlist
+│       │   │   │   │   └── detail
+│       │   │   │   ├── parallel
+│       │   │   │   │   └── detail
+│       │   │   │   ├── planar_detail
+│       │   │   │   └── property_maps
+│       │   │   ├── hana
+│       │   │   │   ├── concept
+│       │   │   │   ├── core
+│       │   │   │   ├── detail
+│       │   │   │   │   ├── operators
+│       │   │   │   │   └── variadic
+│       │   │   │   │       └── reverse_apply
+│       │   │   │   ├── experimental
+│       │   │   │   ├── ext
+│       │   │   │   │   ├── boost
+│       │   │   │   │   │   ├── fusion
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   └── mpl
+│       │   │   │   │   └── std
+│       │   │   │   ├── functional
+│       │   │   │   └── fwd
+│       │   │   │       ├── concept
+│       │   │   │       └── core
+│       │   │   ├── heap
+│       │   │   │   └── detail
+│       │   │   ├── histogram
+│       │   │   │   ├── accumulators
+│       │   │   │   ├── algorithm
+│       │   │   │   ├── axis
+│       │   │   │   └── detail
+│       │   │   ├── hof
+│       │   │   │   └── detail
+│       │   │   ├── icl
+│       │   │   │   ├── concept
+│       │   │   │   ├── detail
+│       │   │   │   ├── predicates
+│       │   │   │   └── type_traits
+│       │   │   ├── integer
+│       │   │   ├── interprocess
+│       │   │   │   ├── allocators
+│       │   │   │   │   └── detail
+│       │   │   │   ├── containers
+│       │   │   │   ├── detail
+│       │   │   │   ├── indexes
+│       │   │   │   ├── ipc
+│       │   │   │   ├── mem_algo
+│       │   │   │   │   └── detail
+│       │   │   │   ├── smart_ptr
+│       │   │   │   │   └── detail
+│       │   │   │   ├── streams
+│       │   │   │   └── sync
+│       │   │   │       ├── detail
+│       │   │   │       ├── posix
+│       │   │   │       ├── shm
+│       │   │   │       ├── spin
+│       │   │   │       └── windows
+│       │   │   ├── intrusive
+│       │   │   │   └── detail
+│       │   │   ├── io
+│       │   │   │   └── detail
+│       │   │   ├── iostreams
+│       │   │   │   ├── detail
+│       │   │   │   │   ├── adapter
+│       │   │   │   │   ├── broken_overload_resolution
+│       │   │   │   │   ├── config
+│       │   │   │   │   └── streambuf
+│       │   │   │   ├── device
+│       │   │   │   └── filter
+│       │   │   ├── iterator
+│       │   │   │   └── detail
+│       │   │   ├── lambda
+│       │   │   │   └── detail
+│       │   │   ├── lexical_cast
+│       │   │   │   └── detail
+│       │   │   ├── locale
+│       │   │   │   └── boundary
+│       │   │   ├── local_function
+│       │   │   │   ├── aux_
+│       │   │   │   │   ├── macro
+│       │   │   │   │   │   └── code_
+│       │   │   │   │   └── preprocessor
+│       │   │   │   │       └── traits
+│       │   │   │   │           ├── decl_
+│       │   │   │   │           │   └── validate_
+│       │   │   │   │           └── decl_sign_
+│       │   │   │   │               └── validate_
+│       │   │   │   └── detail
+│       │   │   │       └── preprocessor
+│       │   │   │           └── keyword
+│       │   │   │               └── facility
+│       │   │   ├── lockfree
+│       │   │   │   └── detail
+│       │   │   ├── log
+│       │   │   │   ├── attributes
+│       │   │   │   ├── core
+│       │   │   │   ├── detail
+│       │   │   │   ├── expressions
+│       │   │   │   │   ├── formatters
+│       │   │   │   │   └── predicates
+│       │   │   │   ├── keywords
+│       │   │   │   ├── sinks
+│       │   │   │   ├── sources
+│       │   │   │   ├── support
+│       │   │   │   └── utility
+│       │   │   │       ├── functional
+│       │   │   │       ├── ipc
+│       │   │   │       ├── manipulators
+│       │   │   │       ├── setup
+│       │   │   │       └── type_dispatch
+│       │   │   ├── logic
+│       │   │   ├── math
+│       │   │   │   ├── bindings
+│       │   │   │   │   └── detail
+│       │   │   │   ├── complex
+│       │   │   │   ├── concepts
+│       │   │   │   ├── constants
+│       │   │   │   ├── cstdfloat
+│       │   │   │   ├── differentiation
+│       │   │   │   ├── distributions
+│       │   │   │   │   └── detail
+│       │   │   │   ├── interpolators
+│       │   │   │   │   └── detail
+│       │   │   │   ├── policies
+│       │   │   │   ├── quadrature
+│       │   │   │   │   └── detail
+│       │   │   │   ├── special_functions
+│       │   │   │   │   └── detail
+│       │   │   │   └── tools
+│       │   │   │       └── detail
+│       │   │   ├── metaparse
+│       │   │   │   ├── error
+│       │   │   │   ├── util
+│       │   │   │   └── v1
+│       │   │   │       ├── cpp11
+│       │   │   │       │   ├── fwd
+│       │   │   │       │   └── impl
+│       │   │   │       ├── cpp98
+│       │   │   │       │   ├── fwd
+│       │   │   │       │   └── impl
+│       │   │   │       ├── error
+│       │   │   │       ├── fwd
+│       │   │   │       ├── impl
+│       │   │   │       │   └── fwd
+│       │   │   │       └── util
+│       │   │   ├── move
+│       │   │   │   ├── algo
+│       │   │   │   │   └── detail
+│       │   │   │   └── detail
+│       │   │   ├── mp11
+│       │   │   │   └── detail
+│       │   │   ├── mpi
+│       │   │   │   ├── collectives
+│       │   │   │   ├── detail
+│       │   │   │   └── python
+│       │   │   ├── mpl
+│       │   │   │   ├── aux_
+│       │   │   │   │   ├── config
+│       │   │   │   │   ├── preprocessed
+│       │   │   │   │   │   ├── bcc
+│       │   │   │   │   │   ├── bcc551
+│       │   │   │   │   │   ├── bcc_pre590
+│       │   │   │   │   │   ├── dmc
+│       │   │   │   │   │   ├── gcc
+│       │   │   │   │   │   ├── msvc60
+│       │   │   │   │   │   ├── msvc70
+│       │   │   │   │   │   ├── mwcw
+│       │   │   │   │   │   ├── no_ctps
+│       │   │   │   │   │   ├── no_ttp
+│       │   │   │   │   │   └── plain
+│       │   │   │   │   ├── preprocessor
+│       │   │   │   │   ├── range_c
+│       │   │   │   │   └── test
+│       │   │   │   ├── limits
+│       │   │   │   ├── list
+│       │   │   │   │   └── aux_
+│       │   │   │   │       └── preprocessed
+│       │   │   │   │           └── plain
+│       │   │   │   ├── map
+│       │   │   │   │   └── aux_
+│       │   │   │   │       └── preprocessed
+│       │   │   │   │           ├── no_ctps
+│       │   │   │   │           ├── plain
+│       │   │   │   │           └── typeof_based
+│       │   │   │   ├── math
+│       │   │   │   ├── multiset
+│       │   │   │   │   └── aux_
+│       │   │   │   ├── set
+│       │   │   │   │   └── aux_
+│       │   │   │   │       └── preprocessed
+│       │   │   │   │           └── plain
+│       │   │   │   └── vector
+│       │   │   │       └── aux_
+│       │   │   │           └── preprocessed
+│       │   │   │               ├── no_ctps
+│       │   │   │               ├── plain
+│       │   │   │               └── typeof_based
+│       │   │   ├── msm
+│       │   │   │   ├── back
+│       │   │   │   ├── front
+│       │   │   │   │   ├── detail
+│       │   │   │   │   └── euml
+│       │   │   │   └── mpl_graph
+│       │   │   │       └── detail
+│       │   │   ├── multi_array
+│       │   │   ├── multi_index
+│       │   │   │   └── detail
+│       │   │   ├── multiprecision
+│       │   │   │   ├── concepts
+│       │   │   │   ├── cpp_bin_float
+│       │   │   │   ├── cpp_int
+│       │   │   │   ├── detail
+│       │   │   │   │   └── functions
+│       │   │   │   └── traits
+│       │   │   ├── numeric
+│       │   │   │   ├── conversion
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── preprocessed
+│       │   │   │   ├── interval
+│       │   │   │   │   ├── compare
+│       │   │   │   │   ├── detail
+│       │   │   │   │   └── ext
+│       │   │   │   ├── odeint
+│       │   │   │   │   ├── algebra
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   ├── external
+│       │   │   │   │   │   ├── blaze
+│       │   │   │   │   │   ├── compute
+│       │   │   │   │   │   ├── eigen
+│       │   │   │   │   │   ├── gsl
+│       │   │   │   │   │   ├── mkl
+│       │   │   │   │   │   ├── mpi
+│       │   │   │   │   │   ├── mtl4
+│       │   │   │   │   │   ├── nt2
+│       │   │   │   │   │   ├── openmp
+│       │   │   │   │   │   ├── thrust
+│       │   │   │   │   │   ├── vexcl
+│       │   │   │   │   │   └── viennacl
+│       │   │   │   │   ├── integrate
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   ├── iterator
+│       │   │   │   │   │   ├── detail
+│       │   │   │   │   │   ├── impl
+│       │   │   │   │   │   └── integrate
+│       │   │   │   │   │       └── detail
+│       │   │   │   │   ├── stepper
+│       │   │   │   │   │   ├── base
+│       │   │   │   │   │   ├── detail
+│       │   │   │   │   │   └── generation
+│       │   │   │   │   └── util
+│       │   │   │   │       └── detail
+│       │   │   │   └── ublas
+│       │   │   │       ├── detail
+│       │   │   │       ├── experimental
+│       │   │   │       ├── opencl
+│       │   │   │       ├── operation
+│       │   │   │       ├── tensor
+│       │   │   │       └── traits
+│       │   │   ├── optional
+│       │   │   │   └── detail
+│       │   │   ├── outcome
+│       │   │   │   ├── detail
+│       │   │   │   ├── experimental
+│       │   │   │   │   └── status-code
+│       │   │   │   │       └── detail
+│       │   │   │   └── policy
+│       │   │   ├── parameter
+│       │   │   │   └── aux_
+│       │   │   │       ├── preprocessor
+│       │   │   │       └── python
+│       │   │   ├── pending
+│       │   │   │   └── detail
+│       │   │   ├── phoenix
+│       │   │   │   ├── bind
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── cpp03
+│       │   │   │   │           └── preprocessed
+│       │   │   │   ├── core
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── cpp03
+│       │   │   │   │           └── preprocessed
+│       │   │   │   ├── function
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── cpp03
+│       │   │   │   │           └── preprocessed
+│       │   │   │   ├── fusion
+│       │   │   │   ├── object
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── cpp03
+│       │   │   │   │           └── preprocessed
+│       │   │   │   ├── operator
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── cpp03
+│       │   │   │   │           └── preprocessed
+│       │   │   │   ├── scope
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── cpp03
+│       │   │   │   │           └── preprocessed
+│       │   │   │   ├── statement
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── preprocessed
+│       │   │   │   ├── stl
+│       │   │   │   │   ├── algorithm
+│       │   │   │   │   │   └── detail
+│       │   │   │   │   └── container
+│       │   │   │   │       └── detail
+│       │   │   │   └── support
+│       │   │   │       ├── detail
+│       │   │   │       ├── preprocessed
+│       │   │   │       └── preprocessor
+│       │   │   ├── poly_collection
+│       │   │   │   └── detail
+│       │   │   ├── polygon
+│       │   │   │   └── detail
+│       │   │   ├── pool
+│       │   │   │   └── detail
+│       │   │   ├── predef
+│       │   │   │   ├── architecture
+│       │   │   │   │   └── x86
+│       │   │   │   ├── compiler
+│       │   │   │   ├── detail
+│       │   │   │   ├── hardware
+│       │   │   │   │   └── simd
+│       │   │   │   │       ├── arm
+│       │   │   │   │       ├── ppc
+│       │   │   │   │       ├── x86
+│       │   │   │   │       └── x86_amd
+│       │   │   │   ├── language
+│       │   │   │   ├── library
+│       │   │   │   │   ├── c
+│       │   │   │   │   └── std
+│       │   │   │   ├── os
+│       │   │   │   │   └── bsd
+│       │   │   │   ├── other
+│       │   │   │   └── platform
+│       │   │   ├── preprocessor
+│       │   │   │   ├── arithmetic
+│       │   │   │   │   └── detail
+│       │   │   │   ├── array
+│       │   │   │   │   └── detail
+│       │   │   │   ├── comparison
+│       │   │   │   ├── config
+│       │   │   │   ├── control
+│       │   │   │   │   └── detail
+│       │   │   │   │       ├── dmc
+│       │   │   │   │       ├── edg
+│       │   │   │   │       └── msvc
+│       │   │   │   ├── debug
+│       │   │   │   ├── detail
+│       │   │   │   │   └── dmc
+│       │   │   │   ├── facilities
+│       │   │   │   │   └── detail
+│       │   │   │   ├── iteration
+│       │   │   │   │   └── detail
+│       │   │   │   │       ├── bounds
+│       │   │   │   │       └── iter
+│       │   │   │   ├── list
+│       │   │   │   │   └── detail
+│       │   │   │   │       ├── dmc
+│       │   │   │   │       └── edg
+│       │   │   │   ├── logical
+│       │   │   │   ├── punctuation
+│       │   │   │   │   └── detail
+│       │   │   │   ├── repetition
+│       │   │   │   │   └── detail
+│       │   │   │   │       ├── dmc
+│       │   │   │   │       ├── edg
+│       │   │   │   │       └── msvc
+│       │   │   │   ├── selection
+│       │   │   │   ├── seq
+│       │   │   │   │   └── detail
+│       │   │   │   ├── slot
+│       │   │   │   │   └── detail
+│       │   │   │   ├── tuple
+│       │   │   │   │   └── detail
+│       │   │   │   └── variadic
+│       │   │   │       └── detail
+│       │   │   ├── process
+│       │   │   │   └── detail
+│       │   │   │       ├── posix
+│       │   │   │       ├── traits
+│       │   │   │       └── windows
+│       │   │   ├── program_options
+│       │   │   │   └── detail
+│       │   │   ├── property_map
+│       │   │   │   └── parallel
+│       │   │   │       ├── detail
+│       │   │   │       └── impl
+│       │   │   ├── property_tree
+│       │   │   │   ├── detail
+│       │   │   │   └── json_parser
+│       │   │   │       └── detail
+│       │   │   ├── proto
+│       │   │   │   ├── context
+│       │   │   │   │   └── detail
+│       │   │   │   │       └── preprocessed
+│       │   │   │   ├── detail
+│       │   │   │   │   └── preprocessed
+│       │   │   │   ├── functional
+│       │   │   │   │   ├── fusion
+│       │   │   │   │   ├── range
+│       │   │   │   │   └── std
+│       │   │   │   └── transform
+│       │   │   │       └── detail
+│       │   │   │           └── preprocessed
+│       │   │   ├── ptr_container
+│       │   │   │   └── detail
+│       │   │   ├── python
+│       │   │   │   ├── converter
+│       │   │   │   ├── detail
+│       │   │   │   ├── numpy
+│       │   │   │   ├── object
+│       │   │   │   └── suite
+│       │   │   │       └── indexing
+│       │   │   │           └── detail
+│       │   │   ├── qvm
+│       │   │   │   ├── detail
+│       │   │   │   └── gen
+│       │   │   ├── random
+│       │   │   │   └── detail
+│       │   │   ├── range
+│       │   │   │   ├── adaptor
+│       │   │   │   ├── algorithm
+│       │   │   │   ├── algorithm_ext
+│       │   │   │   └── detail
+│       │   │   ├── ratio
+│       │   │   │   ├── detail
+│       │   │   │   │   └── mpl
+│       │   │   │   └── mpl
+│       │   │   ├── regex
+│       │   │   │   ├── config
+│       │   │   │   ├── pending
+│       │   │   │   └── v4
+│       │   │   ├── safe_numerics
+│       │   │   │   └── concept
+│       │   │   ├── serialization
+│       │   │   │   └── detail
+│       │   │   ├── signals2
+│       │   │   │   └── detail
+│       │   │   ├── smart_ptr
+│       │   │   │   └── detail
+│       │   │   ├── sort
+│       │   │   │   ├── block_indirect_sort
+│       │   │   │   │   └── blk_detail
+│       │   │   │   ├── common
+│       │   │   │   │   └── util
+│       │   │   │   ├── flat_stable_sort
+│       │   │   │   ├── heap_sort
+│       │   │   │   ├── insert_sort
+│       │   │   │   ├── parallel_stable_sort
+│       │   │   │   ├── pdqsort
+│       │   │   │   ├── sample_sort
+│       │   │   │   ├── spinsort
+│       │   │   │   └── spreadsort
+│       │   │   │       └── detail
+│       │   │   ├── spirit
+│       │   │   │   ├── home
+│       │   │   │   │   ├── classic
+│       │   │   │   │   │   ├── actor
+│       │   │   │   │   │   ├── attribute
+│       │   │   │   │   │   ├── core
+│       │   │   │   │   │   │   ├── composite
+│       │   │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   │   ├── impl
+│       │   │   │   │   │   │   ├── non_terminal
+│       │   │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   │   ├── primitives
+│       │   │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   │   └── scanner
+│       │   │   │   │   │   │       └── impl
+│       │   │   │   │   │   ├── debug
+│       │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   ├── dynamic
+│       │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   ├── error_handling
+│       │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   ├── iterator
+│       │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   ├── meta
+│       │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   ├── phoenix
+│       │   │   │   │   │   ├── symbols
+│       │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   ├── tree
+│       │   │   │   │   │   │   └── impl
+│       │   │   │   │   │   └── utility
+│       │   │   │   │   │       └── impl
+│       │   │   │   │   │           └── chset
+│       │   │   │   │   ├── karma
+│       │   │   │   │   │   ├── action
+│       │   │   │   │   │   ├── auto
+│       │   │   │   │   │   ├── auxiliary
+│       │   │   │   │   │   ├── binary
+│       │   │   │   │   │   ├── char
+│       │   │   │   │   │   ├── detail
+│       │   │   │   │   │   ├── directive
+│       │   │   │   │   │   ├── nonterminal
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── numeric
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── operator
+│       │   │   │   │   │   ├── stream
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   └── string
+│       │   │   │   │   ├── lex
+│       │   │   │   │   │   ├── detail
+│       │   │   │   │   │   ├── lexer
+│       │   │   │   │   │   │   └── lexertl
+│       │   │   │   │   │   └── qi
+│       │   │   │   │   ├── qi
+│       │   │   │   │   │   ├── action
+│       │   │   │   │   │   ├── auto
+│       │   │   │   │   │   ├── auxiliary
+│       │   │   │   │   │   ├── binary
+│       │   │   │   │   │   ├── char
+│       │   │   │   │   │   ├── detail
+│       │   │   │   │   │   ├── directive
+│       │   │   │   │   │   ├── nonterminal
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── numeric
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── operator
+│       │   │   │   │   │   ├── stream
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   └── string
+│       │   │   │   │   │       └── detail
+│       │   │   │   │   ├── support
+│       │   │   │   │   │   ├── algorithm
+│       │   │   │   │   │   ├── auto
+│       │   │   │   │   │   ├── auxiliary
+│       │   │   │   │   │   ├── char_encoding
+│       │   │   │   │   │   │   └── unicode
+│       │   │   │   │   │   ├── char_set
+│       │   │   │   │   │   ├── detail
+│       │   │   │   │   │   │   ├── endian
+│       │   │   │   │   │   │   └── lexer
+│       │   │   │   │   │   │       ├── containers
+│       │   │   │   │   │   │       ├── conversion
+│       │   │   │   │   │   │       ├── parser
+│       │   │   │   │   │   │       │   ├── tokeniser
+│       │   │   │   │   │   │       │   └── tree
+│       │   │   │   │   │   │       └── partition
+│       │   │   │   │   │   ├── iterators
+│       │   │   │   │   │   │   └── detail
+│       │   │   │   │   │   ├── nonterminal
+│       │   │   │   │   │   └── utree
+│       │   │   │   │   │       └── detail
+│       │   │   │   │   └── x3
+│       │   │   │   │       ├── auxiliary
+│       │   │   │   │       ├── binary
+│       │   │   │   │       ├── char
+│       │   │   │   │       │   └── detail
+│       │   │   │   │       ├── core
+│       │   │   │   │       │   └── detail
+│       │   │   │   │       ├── directive
+│       │   │   │   │       ├── nonterminal
+│       │   │   │   │       │   └── detail
+│       │   │   │   │       ├── numeric
+│       │   │   │   │       ├── operator
+│       │   │   │   │       │   └── detail
+│       │   │   │   │       ├── string
+│       │   │   │   │       │   └── detail
+│       │   │   │   │       └── support
+│       │   │   │   │           ├── ast
+│       │   │   │   │           ├── numeric_utils
+│       │   │   │   │           │   └── detail
+│       │   │   │   │           ├── traits
+│       │   │   │   │           └── utility
+│       │   │   │   ├── include
+│       │   │   │   └── repository
+│       │   │   │       ├── home
+│       │   │   │       │   ├── karma
+│       │   │   │       │   │   ├── directive
+│       │   │   │       │   │   └── nonterminal
+│       │   │   │       │   ├── qi
+│       │   │   │       │   │   ├── directive
+│       │   │   │       │   │   ├── nonterminal
+│       │   │   │       │   │   ├── operator
+│       │   │   │       │   │   │   └── detail
+│       │   │   │       │   │   └── primitive
+│       │   │   │       │   └── support
+│       │   │   │       └── include
+│       │   │   ├── stacktrace
+│       │   │   │   └── detail
+│       │   │   ├── statechart
+│       │   │   │   └── detail
+│       │   │   ├── system
+│       │   │   │   └── detail
+│       │   │   ├── test
+│       │   │   │   ├── data
+│       │   │   │   │   └── monomorphic
+│       │   │   │   │       └── generators
+│       │   │   │   ├── detail
+│       │   │   │   ├── impl
+│       │   │   │   ├── included
+│       │   │   │   ├── output
+│       │   │   │   ├── tools
+│       │   │   │   │   ├── detail
+│       │   │   │   │   └── old
+│       │   │   │   ├── tree
+│       │   │   │   └── utils
+│       │   │   │       ├── basic_cstring
+│       │   │   │       ├── iterator
+│       │   │   │       └── runtime
+│       │   │   │           ├── cla
+│       │   │   │           └── env
+│       │   │   ├── thread
+│       │   │   │   ├── concurrent_queues
+│       │   │   │   │   └── detail
+│       │   │   │   ├── csbl
+│       │   │   │   │   └── memory
+│       │   │   │   ├── detail
+│       │   │   │   ├── executors
+│       │   │   │   │   └── detail
+│       │   │   │   ├── experimental
+│       │   │   │   │   ├── config
+│       │   │   │   │   └── parallel
+│       │   │   │   │       ├── v1
+│       │   │   │   │       └── v2
+│       │   │   │   ├── futures
+│       │   │   │   ├── pthread
+│       │   │   │   ├── v2
+│       │   │   │   └── win32
+│       │   │   ├── timer
+│       │   │   ├── tti
+│       │   │   │   ├── detail
+│       │   │   │   └── gen
+│       │   │   ├── tuple
+│       │   │   │   └── detail
+│       │   │   ├── type_erasure
+│       │   │   │   └── detail
+│       │   │   ├── type_index
+│       │   │   │   ├── detail
+│       │   │   │   └── runtime_cast
+│       │   │   │       └── detail
+│       │   │   ├── typeof
+│       │   │   │   ├── dmc
+│       │   │   │   ├── msvc
+│       │   │   │   └── std
+│       │   │   ├── type_traits
+│       │   │   │   └── detail
+│       │   │   ├── units
+│       │   │   │   ├── base_units
+│       │   │   │   │   ├── angle
+│       │   │   │   │   ├── astronomical
+│       │   │   │   │   ├── cgs
+│       │   │   │   │   ├── imperial
+│       │   │   │   │   ├── information
+│       │   │   │   │   ├── metric
+│       │   │   │   │   ├── si
+│       │   │   │   │   ├── temperature
+│       │   │   │   │   └── us
+│       │   │   │   ├── detail
+│       │   │   │   ├── physical_dimensions
+│       │   │   │   └── systems
+│       │   │   │       ├── angle
+│       │   │   │       ├── cgs
+│       │   │   │       ├── detail
+│       │   │   │       ├── information
+│       │   │   │       ├── si
+│       │   │   │       │   └── codata
+│       │   │   │       └── temperature
+│       │   │   ├── unordered
+│       │   │   │   └── detail
+│       │   │   ├── utility
+│       │   │   │   └── detail
+│       │   │   ├── uuid
+│       │   │   │   └── detail
+│       │   │   ├── variant
+│       │   │   │   └── detail
+│       │   │   ├── vmd
+│       │   │   │   ├── array
+│       │   │   │   ├── detail
+│       │   │   │   │   └── recurse
+│       │   │   │   │       ├── data_equal
+│       │   │   │   │       └── equal
+│       │   │   │   ├── list
+│       │   │   │   ├── seq
+│       │   │   │   └── tuple
+│       │   │   ├── wave
+│       │   │   │   ├── cpplexer
+│       │   │   │   │   └── re2clex
+│       │   │   │   ├── grammars
+│       │   │   │   └── util
+│       │   │   ├── winapi
+│       │   │   │   └── detail
+│       │   │   ├── xpressive
+│       │   │   │   ├── detail
+│       │   │   │   │   ├── core
+│       │   │   │   │   │   └── matcher
+│       │   │   │   │   ├── dynamic
+│       │   │   │   │   ├── static
+│       │   │   │   │   │   └── transforms
+│       │   │   │   │   └── utility
+│       │   │   │   │       └── chset
+│       │   │   │   └── traits
+│       │   │   │       └── detail
+│       │   │   └── yap
+│       │   │       └── detail
+│       │   ├── capnp
+│       │   │   └── compat
+│       │   ├── gsl
+│       │   ├── kj
+│       │   │   ├── compat
+│       │   │   ├── parse
+│       │   │   └── std
+│       │   ├── lzma
+│       │   ├── mash
+│       │   │   └── capnp
+│       │   ├── ncurses
+│       │   ├── ncursesw
+│       │   ├── openssl
+│       │   ├── python3.8
+│       │   │   ├── cpython
+│       │   │   └── internal
+│       │   ├── readline
+│       │   ├── rpcsvc
+│       │   ├── unicode
+│       │   └── uuid
+│       ├── lib
+│       │   ├── cmake
+│       │   │   ├── Boost-1.70.0
+│       │   │   ├── boost_atomic-1.70.0
+│       │   │   ├── boost_chrono-1.70.0
+│       │   │   ├── boost_container-1.70.0
+│       │   │   ├── boost_context-1.70.0
+│       │   │   ├── boost_contract-1.70.0
+│       │   │   ├── boost_coroutine-1.70.0
+│       │   │   ├── boost_date_time-1.70.0
+│       │   │   ├── boost_exception-1.70.0
+│       │   │   ├── boost_fiber-1.70.0
+│       │   │   ├── boost_fiber_numa-1.70.0
+│       │   │   ├── boost_filesystem-1.70.0
+│       │   │   ├── boost_graph-1.70.0
+│       │   │   ├── boost_graph_parallel-1.70.0
+│       │   │   ├── boost_headers-1.70.0
+│       │   │   ├── boost_iostreams-1.70.0
+│       │   │   ├── boost_locale-1.70.0
+│       │   │   ├── boost_log-1.70.0
+│       │   │   ├── boost_log_setup-1.70.0
+│       │   │   ├── boost_math-1.70.0
+│       │   │   ├── boost_math_c99-1.70.0
+│       │   │   ├── boost_math_c99f-1.70.0
+│       │   │   ├── boost_math_c99l-1.70.0
+│       │   │   ├── boost_math_tr1-1.70.0
+│       │   │   ├── boost_math_tr1f-1.70.0
+│       │   │   ├── boost_math_tr1l-1.70.0
+│       │   │   ├── boost_mpi-1.70.0
+│       │   │   ├── boost_numpy-1.70.0
+│       │   │   ├── boost_prg_exec_monitor-1.70.0
+│       │   │   ├── boost_program_options-1.70.0
+│       │   │   ├── boost_python-1.70.0
+│       │   │   ├── boost_random-1.70.0
+│       │   │   ├── boost_regex-1.70.0
+│       │   │   ├── boost_serialization-1.70.0
+│       │   │   ├── boost_stacktrace_addr2line-1.70.0
+│       │   │   ├── boost_stacktrace_backtrace-1.70.0
+│       │   │   ├── boost_stacktrace_basic-1.70.0
+│       │   │   ├── boost_stacktrace_noop-1.70.0
+│       │   │   ├── boost_stacktrace_windbg-1.70.0
+│       │   │   ├── boost_stacktrace_windbg_cached-1.70.0
+│       │   │   ├── boost_system-1.70.0
+│       │   │   ├── boost_test_exec_monitor-1.70.0
+│       │   │   ├── boost_thread-1.70.0
+│       │   │   ├── boost_timer-1.70.0
+│       │   │   ├── boost_type_erasure-1.70.0
+│       │   │   ├── boost_unit_test_framework-1.70.0
+│       │   │   ├── boost_wave-1.70.0
+│       │   │   ├── boost_wserialization-1.70.0
+│       │   │   ├── CapnProto
+│       │   │   ├── OpenSSL
+│       │   │   └── zstd
+│       │   ├── icu
+│       │   │   ├── 67.1
+│       │   │   └── current -> 67.1
+│       │   ├── itcl4.2.3
+│       │   ├── pkgconfig
+│       │   ├── python3.8
+│       │   │   ├── asyncio
+│       │   │   │   └── __pycache__
+│       │   │   ├── collections
+│       │   │   │   └── __pycache__
+│       │   │   ├── concurrent
+│       │   │   │   ├── futures
+│       │   │   │   │   └── __pycache__
+│       │   │   │   └── __pycache__
+│       │   │   ├── config-3.8-x86_64-linux-gnu
+│       │   │   │   └── __pycache__
+│       │   │   ├── ctypes
+│       │   │   │   ├── macholib
+│       │   │   │   │   └── __pycache__
+│       │   │   │   └── __pycache__
+│       │   │   ├── curses
+│       │   │   │   └── __pycache__
+│       │   │   ├── dbm
+│       │   │   │   └── __pycache__
+│       │   │   ├── distutils
+│       │   │   │   ├── command
+│       │   │   │   │   └── __pycache__
+│       │   │   │   ├── __pycache__
+│       │   │   │   └── tests
+│       │   │   │       └── __pycache__
+│       │   │   ├── email
+│       │   │   │   ├── mime
+│       │   │   │   │   └── __pycache__
+│       │   │   │   └── __pycache__
+│       │   │   ├── encodings
+│       │   │   │   └── __pycache__
+│       │   │   ├── ensurepip
+│       │   │   │   ├── _bundled
+│       │   │   │   └── __pycache__
+│       │   │   ├── html
+│       │   │   │   └── __pycache__
+│       │   │   ├── http
+│       │   │   │   └── __pycache__
+│       │   │   ├── idlelib
+│       │   │   │   ├── Icons
+│       │   │   │   ├── idle_test
+│       │   │   │   │   └── __pycache__
+│       │   │   │   └── __pycache__
+│       │   │   ├── importlib
+│       │   │   │   └── __pycache__
+│       │   │   ├── json
+│       │   │   │   └── __pycache__
+│       │   │   ├── lib2to3
+│       │   │   │   ├── fixes
+│       │   │   │   │   └── __pycache__
+│       │   │   │   ├── pgen2
+│       │   │   │   │   └── __pycache__
+│       │   │   │   ├── __pycache__
+│       │   │   │   └── tests
+│       │   │   │       ├── data
+│       │   │   │       │   ├── fixers
+│       │   │   │       │   │   ├── myfixes
+│       │   │   │       │   │   │   └── __pycache__
+│       │   │   │       │   │   └── __pycache__
+│       │   │   │       │   └── __pycache__
+│       │   │   │       └── __pycache__
+│       │   │   ├── lib-dynload
+│       │   │   ├── logging
+│       │   │   │   └── __pycache__
+│       │   │   ├── multiprocessing
+│       │   │   │   ├── dummy
+│       │   │   │   │   └── __pycache__
+│       │   │   │   └── __pycache__
+│       │   │   ├── __pycache__
+│       │   │   ├── pydoc_data
+│       │   │   │   └── __pycache__
+│       │   │   ├── site-packages
+│       │   │   │   ├── colorama
+│       │   │   │   │   ├── __pycache__
+│       │   │   │   │   └── tests
+│       │   │   │   │       └── __pycache__
+│       │   │   │   ├── colorama-0.4.6.dist-info
+│       │   │   │   │   └── licenses
+│       │   │   │   ├── dendropy
+│       │   │   │   │   ├── application
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── calculate
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── dataio
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── datamodel
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── treemodel
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── interop
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── legacy
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── mathlib
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── model
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── __pycache__
+│       │   │   │   │   ├── simulate
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   └── utility
+│       │   │   │   │       ├── libexec
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       └── __pycache__
+│       │   │   │   ├── DendroPy-5.0.6.dist-info
+│       │   │   │   ├── _distutils_hack
+│       │   │   │   │   └── __pycache__
+│       │   │   │   ├── gtdbtk
+│       │   │   │   │   ├── biolib_lite
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── config
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── external
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── pypfam
+│       │   │   │   │   │       ├── HMM
+│       │   │   │   │   │       │   └── __pycache__
+│       │   │   │   │   │       ├── __pycache__
+│       │   │   │   │   │       └── Scan
+│       │   │   │   │   │           └── __pycache__
+│       │   │   │   │   ├── io
+│       │   │   │   │   │   ├── marker
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── prodigal
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── model
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── pipeline
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── __pycache__
+│       │   │   │   │   └── tests
+│       │   │   │   │       └── data
+│       │   │   │   │           └── genomes
+│       │   │   │   ├── gtdbtk-2.1.1.dist-info
+│       │   │   │   ├── numpy
+│       │   │   │   │   ├── array_api
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── compat
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── core
+│       │   │   │   │   │   ├── include
+│       │   │   │   │   │   │   └── numpy
+│       │   │   │   │   │   │       ├── libdivide
+│       │   │   │   │   │   │       └── random
+│       │   │   │   │   │   ├── lib
+│       │   │   │   │   │   │   └── npy-pkg-config
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       ├── data
+│       │   │   │   │   │       ├── examples
+│       │   │   │   │   │       │   ├── cython
+│       │   │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │   │       │   └── limited_api
+│       │   │   │   │   │       │       └── __pycache__
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── distutils
+│       │   │   │   │   │   ├── checks
+│       │   │   │   │   │   ├── command
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── fcompiler
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── mingw
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── doc
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── f2py
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   ├── src
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       ├── __pycache__
+│       │   │   │   │   │       └── src
+│       │   │   │   │   │           ├── abstract_interface
+│       │   │   │   │   │           ├── array_from_pyobj
+│       │   │   │   │   │           ├── assumed_shape
+│       │   │   │   │   │           ├── block_docstring
+│       │   │   │   │   │           ├── callback
+│       │   │   │   │   │           ├── cli
+│       │   │   │   │   │           ├── common
+│       │   │   │   │   │           ├── crackfortran
+│       │   │   │   │   │           ├── f2cmap
+│       │   │   │   │   │           ├── kind
+│       │   │   │   │   │           ├── mixed
+│       │   │   │   │   │           ├── module_data
+│       │   │   │   │   │           ├── negative_bounds
+│       │   │   │   │   │           ├── parameter
+│       │   │   │   │   │           ├── quoted_character
+│       │   │   │   │   │           ├── regression
+│       │   │   │   │   │           ├── return_character
+│       │   │   │   │   │           ├── return_complex
+│       │   │   │   │   │           ├── return_integer
+│       │   │   │   │   │           ├── return_logical
+│       │   │   │   │   │           ├── return_real
+│       │   │   │   │   │           ├── size
+│       │   │   │   │   │           ├── string
+│       │   │   │   │   │           └── value_attrspec
+│       │   │   │   │   ├── fft
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── lib
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       ├── data
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── linalg
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── ma
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── matrixlib
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── polynomial
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── __pycache__
+│       │   │   │   │   ├── _pyinstaller
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── random
+│       │   │   │   │   │   ├── _examples
+│       │   │   │   │   │   │   ├── cffi
+│       │   │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   │   ├── cython
+│       │   │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   │   └── numba
+│       │   │   │   │   │   │       └── __pycache__
+│       │   │   │   │   │   ├── lib
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       ├── data
+│       │   │   │   │   │       │   └── __pycache__
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── testing
+│       │   │   │   │   │   ├── _private
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── tests
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── typing
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       ├── data
+│       │   │   │   │   │       │   ├── fail
+│       │   │   │   │   │       │   ├── misc
+│       │   │   │   │   │       │   ├── pass
+│       │   │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │   │       │   └── reveal
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   └── _typing
+│       │   │   │   │       └── __pycache__
+│       │   │   │   ├── numpy-1.24.4.dist-info
+│       │   │   │   ├── pip
+│       │   │   │   │   ├── _internal
+│       │   │   │   │   │   ├── cli
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── commands
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── distributions
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── index
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── locations
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── metadata
+│       │   │   │   │   │   │   ├── importlib
+│       │   │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── models
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── network
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── operations
+│       │   │   │   │   │   │   ├── build
+│       │   │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   │   ├── install
+│       │   │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   ├── req
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── resolution
+│       │   │   │   │   │   │   ├── legacy
+│       │   │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   │   └── resolvelib
+│       │   │   │   │   │   │       └── __pycache__
+│       │   │   │   │   │   ├── utils
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   └── vcs
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── __pycache__
+│       │   │   │   │   └── _vendor
+│       │   │   │   │       ├── cachecontrol
+│       │   │   │   │       │   ├── caches
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── certifi
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── distlib
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── distro
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── idna
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── msgpack
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── packaging
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── pkg_resources
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── platformdirs
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── __pycache__
+│       │   │   │   │       ├── pygments
+│       │   │   │   │       │   ├── filters
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   ├── formatters
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   ├── lexers
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   ├── __pycache__
+│       │   │   │   │       │   └── styles
+│       │   │   │   │       │       └── __pycache__
+│       │   │   │   │       ├── pyproject_hooks
+│       │   │   │   │       │   ├── _in_process
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── requests
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── resolvelib
+│       │   │   │   │       │   ├── compat
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── rich
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── tomli
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── truststore
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       └── urllib3
+│       │   │   │   │           ├── contrib
+│       │   │   │   │           │   ├── __pycache__
+│       │   │   │   │           │   └── _securetransport
+│       │   │   │   │           │       └── __pycache__
+│       │   │   │   │           ├── packages
+│       │   │   │   │           │   ├── backports
+│       │   │   │   │           │   │   └── __pycache__
+│       │   │   │   │           │   └── __pycache__
+│       │   │   │   │           ├── __pycache__
+│       │   │   │   │           └── util
+│       │   │   │   │               └── __pycache__
+│       │   │   │   ├── pip-24.3.1.dist-info
+│       │   │   │   ├── pkg_resources
+│       │   │   │   │   ├── __pycache__
+│       │   │   │   │   └── tests
+│       │   │   │   │       ├── data
+│       │   │   │   │       │   ├── my-test-package-source
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   ├── my-test-package_unpacked-egg
+│       │   │   │   │       │   │   └── my_test_package-1.0-py3.7.egg
+│       │   │   │   │       │   │       └── EGG-INFO
+│       │   │   │   │       │   ├── my-test-package-zip
+│       │   │   │   │       │   └── my-test-package_zipped-egg
+│       │   │   │   │       └── __pycache__
+│       │   │   │   ├── setuptools
+│       │   │   │   │   ├── command
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── compat
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── config
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── _validate_pyproject
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── _distutils
+│       │   │   │   │   │   ├── command
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── compat
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── __pycache__
+│       │   │   │   │   │   └── tests
+│       │   │   │   │   │       ├── compat
+│       │   │   │   │   │       │   └── __pycache__
+│       │   │   │   │   │       └── __pycache__
+│       │   │   │   │   ├── __pycache__
+│       │   │   │   │   ├── tests
+│       │   │   │   │   │   ├── compat
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── config
+│       │   │   │   │   │   │   ├── downloads
+│       │   │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   ├── indexes
+│       │   │   │   │   │   │   └── test_links_priority
+│       │   │   │   │   │   │       └── simple
+│       │   │   │   │   │   │           └── foobar
+│       │   │   │   │   │   ├── integration
+│       │   │   │   │   │   │   └── __pycache__
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   └── _vendor
+│       │   │   │   │       ├── autocommand
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── autocommand-2.2.2.dist-info
+│       │   │   │   │       ├── backports
+│       │   │   │   │       │   ├── __pycache__
+│       │   │   │   │       │   └── tarfile
+│       │   │   │   │       │       ├── compat
+│       │   │   │   │       │       │   └── __pycache__
+│       │   │   │   │       │       └── __pycache__
+│       │   │   │   │       ├── backports.tarfile-1.2.0.dist-info
+│       │   │   │   │       ├── importlib_metadata
+│       │   │   │   │       │   ├── compat
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── importlib_metadata-8.0.0.dist-info
+│       │   │   │   │       ├── importlib_resources
+│       │   │   │   │       │   ├── compat
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   ├── future
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   ├── __pycache__
+│       │   │   │   │       │   └── tests
+│       │   │   │   │       │       ├── compat
+│       │   │   │   │       │       │   └── __pycache__
+│       │   │   │   │       │       ├── data01
+│       │   │   │   │       │       │   ├── __pycache__
+│       │   │   │   │       │       │   └── subdirectory
+│       │   │   │   │       │       │       └── __pycache__
+│       │   │   │   │       │       ├── data02
+│       │   │   │   │       │       │   ├── one
+│       │   │   │   │       │       │   │   └── __pycache__
+│       │   │   │   │       │       │   ├── __pycache__
+│       │   │   │   │       │       │   ├── subdirectory
+│       │   │   │   │       │       │   │   └── subsubdir
+│       │   │   │   │       │       │   └── two
+│       │   │   │   │       │       │       └── __pycache__
+│       │   │   │   │       │       ├── namespacedata01
+│       │   │   │   │       │       │   └── subdirectory
+│       │   │   │   │       │       └── __pycache__
+│       │   │   │   │       ├── importlib_resources-6.4.0.dist-info
+│       │   │   │   │       ├── inflect
+│       │   │   │   │       │   ├── compat
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── inflect-7.3.1.dist-info
+│       │   │   │   │       ├── jaraco
+│       │   │   │   │       │   ├── collections
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   ├── functools
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   ├── __pycache__
+│       │   │   │   │       │   └── text
+│       │   │   │   │       │       └── __pycache__
+│       │   │   │   │       ├── jaraco.collections-5.1.0.dist-info
+│       │   │   │   │       ├── jaraco.context-5.3.0.dist-info
+│       │   │   │   │       ├── jaraco.functools-4.0.1.dist-info
+│       │   │   │   │       ├── jaraco.text-3.12.1.dist-info
+│       │   │   │   │       ├── more_itertools
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── more_itertools-10.3.0.dist-info
+│       │   │   │   │       ├── packaging
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── packaging-24.1.dist-info
+│       │   │   │   │       ├── platformdirs
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── platformdirs-4.2.2.dist-info
+│       │   │   │   │       │   └── licenses
+│       │   │   │   │       ├── __pycache__
+│       │   │   │   │       ├── tomli
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── tomli-2.0.1.dist-info
+│       │   │   │   │       ├── typeguard
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── typeguard-4.3.0.dist-info
+│       │   │   │   │       ├── typing_extensions-4.12.2.dist-info
+│       │   │   │   │       ├── wheel
+│       │   │   │   │       │   ├── cli
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   ├── __pycache__
+│       │   │   │   │       │   └── vendored
+│       │   │   │   │       │       ├── packaging
+│       │   │   │   │       │       │   └── __pycache__
+│       │   │   │   │       │       └── __pycache__
+│       │   │   │   │       ├── wheel-0.43.0.dist-info
+│       │   │   │   │       ├── zipp
+│       │   │   │   │       │   ├── compat
+│       │   │   │   │       │   │   └── __pycache__
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       └── zipp-3.19.2.dist-info
+│       │   │   │   ├── setuptools-75.3.0-py3.13.egg-info
+│       │   │   │   ├── tests
+│       │   │   │   │   ├── __pycache__
+│       │   │   │   │   └── test_gtdbtk
+│       │   │   │   │       ├── __pycache__
+│       │   │   │   │       ├── test_biolib_lite
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       ├── test_external
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       └── test_io
+│       │   │   │   │           ├── __pycache__
+│       │   │   │   │           ├── test_marker
+│       │   │   │   │           │   └── __pycache__
+│       │   │   │   │           └── test_prodigal
+│       │   │   │   │               └── __pycache__
+│       │   │   │   ├── tqdm
+│       │   │   │   │   ├── contrib
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   └── __pycache__
+│       │   │   │   ├── tqdm-4.67.1.dist-info
+│       │   │   │   ├── wheel
+│       │   │   │   │   ├── cli
+│       │   │   │   │   │   └── __pycache__
+│       │   │   │   │   ├── __pycache__
+│       │   │   │   │   └── vendored
+│       │   │   │   │       ├── packaging
+│       │   │   │   │       │   └── __pycache__
+│       │   │   │   │       └── __pycache__
+│       │   │   │   └── wheel-0.45.1.dist-info
+│       │   │   ├── sqlite3
+│       │   │   │   └── __pycache__
+│       │   │   ├── test
+│       │   │   │   ├── __pycache__
+│       │   │   │   └── support
+│       │   │   │       └── __pycache__
+│       │   │   ├── tkinter
+│       │   │   │   └── __pycache__
+│       │   │   ├── turtledemo
+│       │   │   │   └── __pycache__
+│       │   │   ├── unittest
+│       │   │   │   └── __pycache__
+│       │   │   ├── urllib
+│       │   │   │   └── __pycache__
+│       │   │   ├── venv
+│       │   │   │   ├── __pycache__
+│       │   │   │   └── scripts
+│       │   │   │       ├── common
+│       │   │   │       └── posix
+│       │   │   ├── wsgiref
+│       │   │   │   └── __pycache__
+│       │   │   ├── xml
+│       │   │   │   ├── dom
+│       │   │   │   │   └── __pycache__
+│       │   │   │   ├── etree
+│       │   │   │   │   └── __pycache__
+│       │   │   │   ├── parsers
+│       │   │   │   │   └── __pycache__
+│       │   │   │   ├── __pycache__
+│       │   │   │   └── sax
+│       │   │   │       └── __pycache__
+│       │   │   └── xmlrpc
+│       │   │       └── __pycache__
+│       │   ├── sqlite3.40.0
+│       │   ├── tcl8
+│       │   │   ├── 8.4
+│       │   │   │   └── platform
+│       │   │   ├── 8.5
+│       │   │   └── 8.6
+│       │   │       └── tdbc
+│       │   ├── tcl8.6
+│       │   │   ├── encoding
+│       │   │   ├── http1.0
+│       │   │   ├── msgs
+│       │   │   └── opt0.4
+│       │   ├── tdbc1.1.5
+│       │   ├── tdbcmysql1.1.5
+│       │   ├── tdbcodbc1.1.5
+│       │   ├── tdbcpostgres1.1.5
+│       │   ├── terminfo -> ../share/terminfo
+│       │   ├── thread2.8.8
+│       │   └── tk8.6
+│       │       ├── demos
+│       │       │   └── images
+│       │       ├── images
+│       │       ├── msgs
+│       │       └── ttk
+│       ├── man
+│       │   └── man1
+│       ├── share
+│       │   ├── aclocal
+│       │   ├── doc
+│       │   │   ├── readline
+│       │   │   └── xz
+│       │   │       └── examples
+│       │   ├── gtdbtk-2.1.1
+│       │   │   └── db
+│       │   ├── icu
+│       │   │   └── 67.1
+│       │   │       └── config
+│       │   ├── info
+│       │   ├── licenses
+│       │   │   ├── gcc-libs
+│       │   │   ├── libgfortran
+│       │   │   └── libstdc++
+│       │   ├── locale
+│       │   │   ├── ca
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── cs
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── da
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── de
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── eo
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── es
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── fi
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── fr
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── hr
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── hu
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── it
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── ka
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── ko
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── nl
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── pl
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── pt
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── pt_BR
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── ro
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── sr
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── sv
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── tr
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── uk
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── vi
+│       │   │   │   └── LC_MESSAGES
+│       │   │   ├── zh_CN
+│       │   │   │   └── LC_MESSAGES
+│       │   │   └── zh_TW
+│       │   │       └── LC_MESSAGES
+│       │   ├── man
+│       │   │   ├── de
+│       │   │   │   └── man1
+│       │   │   ├── fr
+│       │   │   │   └── man1
+│       │   │   ├── it
+│       │   │   │   └── man1
+│       │   │   ├── ko
+│       │   │   │   └── man1
+│       │   │   ├── man1
+│       │   │   ├── man3
+│       │   │   ├── man5
+│       │   │   ├── man8
+│       │   │   ├── pt_BR
+│       │   │   │   └── man1
+│       │   │   ├── ro
+│       │   │   │   └── man1
+│       │   │   ├── sr
+│       │   │   │   └── man1
+│       │   │   └── uk
+│       │   │       └── man1
+│       │   ├── tabset
+│       │   └── terminfo
+│       │       ├── 31
+│       │       ├── 32
+│       │       ├── 33
+│       │       ├── 34
+│       │       ├── 35
+│       │       ├── 36
+│       │       ├── 37
+│       │       ├── 38
+│       │       ├── 39
+│       │       ├── 41
+│       │       ├── 45
+│       │       ├── 4c
+│       │       ├── 4d
+│       │       ├── 4e
+│       │       ├── 50
+│       │       ├── 51
+│       │       ├── 58
+│       │       ├── 61
+│       │       ├── 62
+│       │       ├── 63
+│       │       ├── 64
+│       │       ├── 65
+│       │       ├── 66
+│       │       ├── 67
+│       │       ├── 68
+│       │       ├── 69
+│       │       ├── 6a
+│       │       ├── 6b
+│       │       ├── 6c
+│       │       ├── 6d
+│       │       ├── 6e
+│       │       ├── 6f
+│       │       ├── 70
+│       │       ├── 71
+│       │       ├── 72
+│       │       ├── 73
+│       │       ├── 74
+│       │       ├── 75
+│       │       ├── 76
+│       │       ├── 77
+│       │       ├── 78
+│       │       └── 7a
+│       ├── ssl
+│       │   ├── certs
+│       │   └── misc
+│       ├── x86_64-conda_cos6-linux-gnu
+│       │   └── bin
+│       └── x86_64-conda-linux-gnu
+│           └── bin
+└── gtdbtk_data
 ```
